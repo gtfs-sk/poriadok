@@ -1,0 +1,21 @@
+[package]
+name = "poriadok-cis"
+description = "Typed parser for Slovak CIS CP XLSX timetables"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+calamine.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+rust_xlsxwriter = "0.107"
