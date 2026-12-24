@@ -1,7 +1,5 @@
 **poriadok-cis** is a Rust parser for Slovak CIS CP timetable XLSX files published on [portal.cp.sk](http://portal.cp.sk/). It takes a workbook and turns it into a typed, JSON-serialisable structure with raw source values and useful diagnostics.
 
-Only the parser lives here — downloading files, matching stops and generating GTFS are not part of this repository.
-
 ### Quick start
 
 ```sh
