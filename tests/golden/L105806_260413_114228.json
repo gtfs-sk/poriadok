@@ -1,0 +1,2643 @@
+{
+  "line": {
+    "raw_title": "Linka číslo 105806",
+    "line_number": "105806",
+    "variant": null,
+    "route_name": "/N236 Bratislava-München-Paris",
+    "raw_validity": "Platí od 13.04.2026 do 03.04.2028",
+    "validity": {
+      "from": "2026-04-13",
+      "to": "2028-04-03"
+    }
+  },
+  "directions": [
+    {
+      "sheet_name": "Smer tam",
+      "kind": "forward",
+      "subtitle": null,
+      "stops": [
+        {
+          "row": 5,
+          "stop_number": "1",
+          "raw_stop": "Bratislava,,AS;MHD",
+          "name": "Bratislava,,AS",
+          "signs": [
+            "MHD"
+          ],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 6,
+          "stop_number": "2",
+          "raw_stop": "Bratislava,Jarovce,št.hr.CLO;CLO",
+          "name": "Bratislava,Jarovce,št.hr.CLO",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 7,
+          "stop_number": "3",
+          "raw_stop": "Kittsee,,ZOLL;CLO",
+          "name": "Kittsee,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 8,
+          "stop_number": "4",
+          "raw_stop": "Wien,,VIB Erdberg",
+          "name": "Wien,,VIB Erdberg",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 9,
+          "stop_number": "4",
+          "raw_stop": "Wien,,VIB Erdberg",
+          "name": "Wien,,VIB Erdberg",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 10,
+          "stop_number": "5",
+          "raw_stop": "Braunau am Inn,,ZOLL;CLO",
+          "name": "Braunau am Inn,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 11,
+          "stop_number": "6",
+          "raw_stop": "Simbach am Inn,,ZOLL;CLO",
+          "name": "Simbach am Inn,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 12,
+          "stop_number": "7",
+          "raw_stop": "Simbach am Inn,,Bahnhof",
+          "name": "Simbach am Inn,,Bahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 13,
+          "stop_number": "7",
+          "raw_stop": "Simbach am Inn,,Bahnhof",
+          "name": "Simbach am Inn,,Bahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 14,
+          "stop_number": "8",
+          "raw_stop": "München,,Messe",
+          "name": "München,,Messe",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 15,
+          "stop_number": "8",
+          "raw_stop": "München,,Messe",
+          "name": "München,,Messe",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 16,
+          "stop_number": "9",
+          "raw_stop": "München,,ZOB Hackerbrücke",
+          "name": "München,,ZOB Hackerbrücke",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 17,
+          "stop_number": "9",
+          "raw_stop": "München,,ZOB Hackerbrücke",
+          "name": "München,,ZOB Hackerbrücke",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 18,
+          "stop_number": "10",
+          "raw_stop": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "name": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 19,
+          "stop_number": "10",
+          "raw_stop": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "name": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 20,
+          "stop_number": "11",
+          "raw_stop": "Stuttgart,,Airport Busterminal SAB",
+          "name": "Stuttgart,,Airport Busterminal SAB",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 21,
+          "stop_number": "11",
+          "raw_stop": "Stuttgart,,Airport Busterminal SAB",
+          "name": "Stuttgart,,Airport Busterminal SAB",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 22,
+          "stop_number": "12",
+          "raw_stop": "Karlsruhe,,Hinterm Bahnhof",
+          "name": "Karlsruhe,,Hinterm Bahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 23,
+          "stop_number": "12",
+          "raw_stop": "Karlsruhe,,Hinterm Bahnhof",
+          "name": "Karlsruhe,,Hinterm Bahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 24,
+          "stop_number": "13",
+          "raw_stop": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "name": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 25,
+          "stop_number": "13",
+          "raw_stop": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "name": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 26,
+          "stop_number": "14",
+          "raw_stop": "Kaiserslautern,,Hbf",
+          "name": "Kaiserslautern,,Hbf",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 27,
+          "stop_number": "14",
+          "raw_stop": "Kaiserslautern,,Hbf",
+          "name": "Kaiserslautern,,Hbf",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 28,
+          "stop_number": "15",
+          "raw_stop": "Homburg,,Busbahnhof",
+          "name": "Homburg,,Busbahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 29,
+          "stop_number": "15",
+          "raw_stop": "Homburg,,Busbahnhof",
+          "name": "Homburg,,Busbahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 30,
+          "stop_number": "16",
+          "raw_stop": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "name": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 31,
+          "stop_number": "16",
+          "raw_stop": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "name": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 32,
+          "stop_number": "17",
+          "raw_stop": "Saarbrücken,,ZOLL;CLO",
+          "name": "Saarbrücken,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 33,
+          "stop_number": "18",
+          "raw_stop": "Stiring-Wendel,,ZOLL;CLO",
+          "name": "Stiring-Wendel,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 34,
+          "stop_number": "19",
+          "raw_stop": "Metz,,gare rout.",
+          "name": "Metz,,gare rout.",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 35,
+          "stop_number": "19",
+          "raw_stop": "Metz,,gare rout.",
+          "name": "Metz,,gare rout.",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 36,
+          "stop_number": "20",
+          "raw_stop": "Chessy,,Sud Disneyland Paris",
+          "name": "Chessy,,Sud Disneyland Paris",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 37,
+          "stop_number": "20",
+          "raw_stop": "Chessy,,Sud Disneyland Paris",
+          "name": "Chessy,,Sud Disneyland Paris",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 38,
+          "stop_number": "21",
+          "raw_stop": "Paris,,Bercy Seine",
+          "name": "Paris,,Bercy Seine",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        }
+      ],
+      "trips": [
+        {
+          "number": 1,
+          "raw_header": "Spoj 1",
+          "column": "D",
+          "signs": [
+            "1",
+            "2",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "16:00",
+                "signs": [],
+                "value": {
+                  "time": "16:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "16:25",
+                "signs": [],
+                "value": {
+                  "time": "16:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "16:25",
+                "signs": [],
+                "value": {
+                  "time": "16:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "17:25",
+                "signs": [],
+                "value": {
+                  "time": "17:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "17:35",
+                "signs": [],
+                "value": {
+                  "time": "17:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:15",
+                "signs": [],
+                "value": {
+                  "time": "21:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:15",
+                "signs": [],
+                "value": {
+                  "time": "21:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:30",
+                "signs": [],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:35",
+                "signs": [],
+                "value": {
+                  "time": "21:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 22:50",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "22:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 22:55",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "22:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 23:20",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "23:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 23:35",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "23:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 0:30",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "00:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 0:35",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "00:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "2:15",
+                "signs": [],
+                "value": {
+                  "time": "02:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "2:20",
+                "signs": [],
+                "value": {
+                  "time": "02:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 3:25",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "03:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 3:30",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "03:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 4:00",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "04:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 4:05",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "04:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 5:10",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "05:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 5:15",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "05:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 6:05",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "06:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 6:10",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "06:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 6:45",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "06:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 6:55",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "06:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:25",
+                "signs": [],
+                "value": {
+                  "time": "07:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:25",
+                "signs": [],
+                "value": {
+                  "time": "07:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:25",
+                "signs": [],
+                "value": {
+                  "time": "08:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:35",
+                "signs": [],
+                "value": {
+                  "time": "08:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "( 12:10",
+                "signs": [
+                  "("
+                ],
+                "value": {
+                  "time": "12:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "( 12:15",
+                "signs": [
+                  "("
+                ],
+                "value": {
+                  "time": "12:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "12:50",
+                "signs": [],
+                "value": {
+                  "time": "12:50"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "raw_header": "Spoj 3",
+          "column": "E",
+          "signs": [
+            "3",
+            "40"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "16:00",
+                "signs": [],
+                "value": {
+                  "time": "16:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "16:25",
+                "signs": [],
+                "value": {
+                  "time": "16:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "16:25",
+                "signs": [],
+                "value": {
+                  "time": "16:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "17:25",
+                "signs": [],
+                "value": {
+                  "time": "17:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "17:35",
+                "signs": [],
+                "value": {
+                  "time": "17:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:15",
+                "signs": [],
+                "value": {
+                  "time": "21:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:15",
+                "signs": [],
+                "value": {
+                  "time": "21:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:30",
+                "signs": [],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:35",
+                "signs": [],
+                "value": {
+                  "time": "21:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 22:50",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "22:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 22:55",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "22:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 23:20",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "23:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 23:35",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "23:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 0:30",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "00:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 0:35",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "00:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "2:15",
+                "signs": [],
+                "value": {
+                  "time": "02:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "2:20",
+                "signs": [],
+                "value": {
+                  "time": "02:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 3:25",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "03:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 3:30",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "03:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 4:00",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "04:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 4:05",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "04:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 5:10",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "05:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 5:15",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "05:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 6:05",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "06:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 6:10",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "06:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 6:45",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "06:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 6:55",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "06:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:25",
+                "signs": [],
+                "value": {
+                  "time": "07:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:25",
+                "signs": [],
+                "value": {
+                  "time": "07:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:25",
+                "signs": [],
+                "value": {
+                  "time": "08:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:35",
+                "signs": [],
+                "value": {
+                  "time": "08:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "( 12:10",
+                "signs": [
+                  "("
+                ],
+                "value": {
+                  "time": "12:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "( 12:15",
+                "signs": [
+                  "("
+                ],
+                "value": {
+                  "time": "12:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "12:50",
+                "signs": [],
+                "value": {
+                  "time": "12:50"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "aux_columns": [
+        {
+          "column": "F",
+          "label": "km",
+          "cells": [
+            {
+              "row": 5,
+              "raw": "0"
+            },
+            {
+              "row": 6,
+              "raw": "12"
+            },
+            {
+              "row": 7,
+              "raw": "14"
+            },
+            {
+              "row": 8,
+              "raw": "78"
+            },
+            {
+              "row": 9,
+              "raw": "78"
+            },
+            {
+              "row": 10,
+              "raw": "381"
+            },
+            {
+              "row": 11,
+              "raw": "381"
+            },
+            {
+              "row": 12,
+              "raw": "382"
+            },
+            {
+              "row": 13,
+              "raw": "382"
+            },
+            {
+              "row": 14,
+              "raw": "494"
+            },
+            {
+              "row": 15,
+              "raw": "494"
+            },
+            {
+              "row": 16,
+              "raw": "509"
+            },
+            {
+              "row": 17,
+              "raw": "509"
+            },
+            {
+              "row": 18,
+              "raw": "574"
+            },
+            {
+              "row": 19,
+              "raw": "574"
+            },
+            {
+              "row": 20,
+              "raw": "719"
+            },
+            {
+              "row": 21,
+              "raw": "719"
+            },
+            {
+              "row": 22,
+              "raw": "796"
+            },
+            {
+              "row": 23,
+              "raw": "796"
+            },
+            {
+              "row": 24,
+              "raw": "833"
+            },
+            {
+              "row": 25,
+              "raw": "833"
+            },
+            {
+              "row": 26,
+              "raw": "887"
+            },
+            {
+              "row": 27,
+              "raw": "887"
+            },
+            {
+              "row": 28,
+              "raw": "930"
+            },
+            {
+              "row": 29,
+              "raw": "930"
+            },
+            {
+              "row": 30,
+              "raw": "962"
+            },
+            {
+              "row": 31,
+              "raw": "962"
+            },
+            {
+              "row": 32,
+              "raw": "969"
+            },
+            {
+              "row": 33,
+              "raw": "969"
+            },
+            {
+              "row": 34,
+              "raw": "1030"
+            },
+            {
+              "row": 35,
+              "raw": "1030"
+            },
+            {
+              "row": 36,
+              "raw": "1329"
+            },
+            {
+              "row": 37,
+              "raw": "1329"
+            },
+            {
+              "row": 38,
+              "raw": "1367"
+            }
+          ]
+        }
+      ],
+      "trailing": [
+        {
+          "row": 40,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Prepravu zabezpečuje: FlixBus DACH GmbH, Warschauer Platz 11-13, 10245 Berlin, tel. 228 880 001, www.flixbus.cz, servis@flixbus.cz"
+            }
+          ]
+        },
+        {
+          "row": 42,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Dopravný prostriedok: Autobus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Smer späť",
+      "kind": "return",
+      "subtitle": "opačný smer",
+      "stops": [
+        {
+          "row": 5,
+          "stop_number": "21",
+          "raw_stop": "Paris,,Bercy Seine",
+          "name": "Paris,,Bercy Seine",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 6,
+          "stop_number": "20",
+          "raw_stop": "Chessy,,Sud Disneyland Paris",
+          "name": "Chessy,,Sud Disneyland Paris",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 7,
+          "stop_number": "20",
+          "raw_stop": "Chessy,,Sud Disneyland Paris",
+          "name": "Chessy,,Sud Disneyland Paris",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 8,
+          "stop_number": "19",
+          "raw_stop": "Metz,,gare rout.",
+          "name": "Metz,,gare rout.",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 9,
+          "stop_number": "19",
+          "raw_stop": "Metz,,gare rout.",
+          "name": "Metz,,gare rout.",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 10,
+          "stop_number": "18",
+          "raw_stop": "Stiring-Wendel,,ZOLL;CLO",
+          "name": "Stiring-Wendel,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 11,
+          "stop_number": "17",
+          "raw_stop": "Saarbrücken,,ZOLL;CLO",
+          "name": "Saarbrücken,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 12,
+          "stop_number": "16",
+          "raw_stop": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "name": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 13,
+          "stop_number": "16",
+          "raw_stop": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "name": "Saarbrücken,,Fernbusbahnhof Dudweilerstrasse",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 14,
+          "stop_number": "15",
+          "raw_stop": "Homburg,,Busbahnhof",
+          "name": "Homburg,,Busbahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 15,
+          "stop_number": "15",
+          "raw_stop": "Homburg,,Busbahnhof",
+          "name": "Homburg,,Busbahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 16,
+          "stop_number": "14",
+          "raw_stop": "Kaiserslautern,,Hbf",
+          "name": "Kaiserslautern,,Hbf",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 17,
+          "stop_number": "14",
+          "raw_stop": "Kaiserslautern,,Hbf",
+          "name": "Kaiserslautern,,Hbf",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 18,
+          "stop_number": "13",
+          "raw_stop": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "name": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 19,
+          "stop_number": "13",
+          "raw_stop": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "name": "Landau in der Pfalz,,ZOB am Bahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 20,
+          "stop_number": "12",
+          "raw_stop": "Karlsruhe,,Hinterm Bahnhof",
+          "name": "Karlsruhe,,Hinterm Bahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 21,
+          "stop_number": "12",
+          "raw_stop": "Karlsruhe,,Hinterm Bahnhof",
+          "name": "Karlsruhe,,Hinterm Bahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 22,
+          "stop_number": "11",
+          "raw_stop": "Stuttgart,,Airport Busterminal SAB",
+          "name": "Stuttgart,,Airport Busterminal SAB",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 23,
+          "stop_number": "11",
+          "raw_stop": "Stuttgart,,Airport Busterminal SAB",
+          "name": "Stuttgart,,Airport Busterminal SAB",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 24,
+          "stop_number": "10",
+          "raw_stop": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "name": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 25,
+          "stop_number": "10",
+          "raw_stop": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "name": "Augsburg,,Fernbushaltestelle Biberbachstraße",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 26,
+          "stop_number": "9",
+          "raw_stop": "München,,ZOB Hackerbrücke",
+          "name": "München,,ZOB Hackerbrücke",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 27,
+          "stop_number": "9",
+          "raw_stop": "München,,ZOB Hackerbrücke",
+          "name": "München,,ZOB Hackerbrücke",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 28,
+          "stop_number": "8",
+          "raw_stop": "München,,Messe",
+          "name": "München,,Messe",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 29,
+          "stop_number": "8",
+          "raw_stop": "München,,Messe",
+          "name": "München,,Messe",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 30,
+          "stop_number": "7",
+          "raw_stop": "Simbach am Inn,,Bahnhof",
+          "name": "Simbach am Inn,,Bahnhof",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 31,
+          "stop_number": "7",
+          "raw_stop": "Simbach am Inn,,Bahnhof",
+          "name": "Simbach am Inn,,Bahnhof",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 32,
+          "stop_number": "6",
+          "raw_stop": "Simbach am Inn,,ZOLL;CLO",
+          "name": "Simbach am Inn,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 33,
+          "stop_number": "5",
+          "raw_stop": "Braunau am Inn,,ZOLL;CLO",
+          "name": "Braunau am Inn,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 34,
+          "stop_number": "4",
+          "raw_stop": "Wien,,VIB Erdberg",
+          "name": "Wien,,VIB Erdberg",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        },
+        {
+          "row": 35,
+          "stop_number": "4",
+          "raw_stop": "Wien,,VIB Erdberg",
+          "name": "Wien,,VIB Erdberg",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 36,
+          "stop_number": "3",
+          "raw_stop": "Kittsee,,ZOLL;CLO",
+          "name": "Kittsee,,ZOLL",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 37,
+          "stop_number": "2",
+          "raw_stop": "Bratislava,Jarovce,št.hr.CLO;CLO",
+          "name": "Bratislava,Jarovce,št.hr.CLO",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 38,
+          "stop_number": "1",
+          "raw_stop": "Bratislava,,AS;MHD",
+          "name": "Bratislava,,AS",
+          "signs": [
+            "MHD"
+          ],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        }
+      ],
+      "trips": [
+        {
+          "number": 2,
+          "raw_header": "Spoj 2",
+          "column": "D",
+          "signs": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "6",
+            "7"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "17:15",
+                "signs": [],
+                "value": {
+                  "time": "17:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": ") 17:55",
+                "signs": [
+                  ")"
+                ],
+                "value": {
+                  "time": "17:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": ") 18:00",
+                "signs": [
+                  ")"
+                ],
+                "value": {
+                  "time": "18:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:30",
+                "signs": [],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:40",
+                "signs": [],
+                "value": {
+                  "time": "21:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "22:45",
+                "signs": [],
+                "value": {
+                  "time": "22:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "22:45",
+                "signs": [],
+                "value": {
+                  "time": "22:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 23:00",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "23:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 23:10",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "23:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 23:40",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "23:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 23:45",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "23:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 0:25",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "00:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 0:30",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "00:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 1:35",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "01:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 1:40",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "01:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 2:10",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "02:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 2:15",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "02:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "3:10",
+                "signs": [],
+                "value": {
+                  "time": "03:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "3:20",
+                "signs": [],
+                "value": {
+                  "time": "03:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 4:55",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "04:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 5:00",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "05:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 5:55",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "05:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 6:20",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "06:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 6:45",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "06:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 6:50",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "06:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:10",
+                "signs": [],
+                "value": {
+                  "time": "08:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:15",
+                "signs": [],
+                "value": {
+                  "time": "08:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:20",
+                "signs": [],
+                "value": {
+                  "time": "08:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:20",
+                "signs": [],
+                "value": {
+                  "time": "08:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "12:00",
+                "signs": [],
+                "value": {
+                  "time": "12:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "12:15",
+                "signs": [],
+                "value": {
+                  "time": "12:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:00",
+                "signs": [],
+                "value": {
+                  "time": "13:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:00",
+                "signs": [],
+                "value": {
+                  "time": "13:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:15",
+                "signs": [],
+                "value": {
+                  "time": "13:15"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "raw_header": "Spoj 4",
+          "column": "E",
+          "signs": [
+            "4",
+            "40"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "17:15",
+                "signs": [],
+                "value": {
+                  "time": "17:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": ") 17:55",
+                "signs": [
+                  ")"
+                ],
+                "value": {
+                  "time": "17:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": ") 18:00",
+                "signs": [
+                  ")"
+                ],
+                "value": {
+                  "time": "18:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:30",
+                "signs": [],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:40",
+                "signs": [],
+                "value": {
+                  "time": "21:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "22:45",
+                "signs": [],
+                "value": {
+                  "time": "22:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "22:45",
+                "signs": [],
+                "value": {
+                  "time": "22:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 23:00",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "23:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "C 23:10",
+                "signs": [
+                  "C"
+                ],
+                "value": {
+                  "time": "23:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 23:40",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "23:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "BC 23:45",
+                "signs": [
+                  "B",
+                  "C"
+                ],
+                "value": {
+                  "time": "23:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 0:25",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "00:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "AB 0:30",
+                "signs": [
+                  "A",
+                  "B"
+                ],
+                "value": {
+                  "time": "00:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 1:35",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "01:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 1:40",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "01:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 2:10",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "02:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "A 2:15",
+                "signs": [
+                  "A"
+                ],
+                "value": {
+                  "time": "02:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "3:10",
+                "signs": [],
+                "value": {
+                  "time": "03:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "3:20",
+                "signs": [],
+                "value": {
+                  "time": "03:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 4:55",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "04:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 5:00",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "05:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 5:55",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "05:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 6:20",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "06:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 6:45",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "06:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "§ 6:50",
+                "signs": [
+                  "§"
+                ],
+                "value": {
+                  "time": "06:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:10",
+                "signs": [],
+                "value": {
+                  "time": "08:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:15",
+                "signs": [],
+                "value": {
+                  "time": "08:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:20",
+                "signs": [],
+                "value": {
+                  "time": "08:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:20",
+                "signs": [],
+                "value": {
+                  "time": "08:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "12:00",
+                "signs": [],
+                "value": {
+                  "time": "12:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "12:15",
+                "signs": [],
+                "value": {
+                  "time": "12:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:00",
+                "signs": [],
+                "value": {
+                  "time": "13:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:00",
+                "signs": [],
+                "value": {
+                  "time": "13:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:15",
+                "signs": [],
+                "value": {
+                  "time": "13:15"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "aux_columns": [
+        {
+          "column": "F",
+          "label": "km",
+          "cells": [
+            {
+              "row": 5,
+              "raw": "0"
+            },
+            {
+              "row": 6,
+              "raw": "40"
+            },
+            {
+              "row": 7,
+              "raw": "40"
+            },
+            {
+              "row": 8,
+              "raw": "341"
+            },
+            {
+              "row": 9,
+              "raw": "341"
+            },
+            {
+              "row": 10,
+              "raw": "403"
+            },
+            {
+              "row": 11,
+              "raw": "403"
+            },
+            {
+              "row": 12,
+              "raw": "409"
+            },
+            {
+              "row": 13,
+              "raw": "409"
+            },
+            {
+              "row": 14,
+              "raw": "441"
+            },
+            {
+              "row": 15,
+              "raw": "441"
+            },
+            {
+              "row": 16,
+              "raw": "484"
+            },
+            {
+              "row": 17,
+              "raw": "484"
+            },
+            {
+              "row": 18,
+              "raw": "538"
+            },
+            {
+              "row": 19,
+              "raw": "538"
+            },
+            {
+              "row": 20,
+              "raw": "575"
+            },
+            {
+              "row": 21,
+              "raw": "575"
+            },
+            {
+              "row": 22,
+              "raw": "652"
+            },
+            {
+              "row": 23,
+              "raw": "652"
+            },
+            {
+              "row": 24,
+              "raw": "797"
+            },
+            {
+              "row": 25,
+              "raw": "797"
+            },
+            {
+              "row": 26,
+              "raw": "860"
+            },
+            {
+              "row": 27,
+              "raw": "860"
+            },
+            {
+              "row": 28,
+              "raw": "875"
+            },
+            {
+              "row": 29,
+              "raw": "875"
+            },
+            {
+              "row": 30,
+              "raw": "983"
+            },
+            {
+              "row": 31,
+              "raw": "983"
+            },
+            {
+              "row": 32,
+              "raw": "984"
+            },
+            {
+              "row": 33,
+              "raw": "984"
+            },
+            {
+              "row": 34,
+              "raw": "1284"
+            },
+            {
+              "row": 35,
+              "raw": "1284"
+            },
+            {
+              "row": 36,
+              "raw": "1345"
+            },
+            {
+              "row": 37,
+              "raw": "1347"
+            },
+            {
+              "row": 38,
+              "raw": "1359"
+            }
+          ]
+        }
+      ],
+      "trailing": [
+        {
+          "row": 40,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Prepravu zabezpečuje: FlixBus DACH GmbH, Warschauer Platz 11-13, 10245 Berlin, tel. 228 880 001, www.flixbus.cz, servis@flixbus.cz"
+            }
+          ]
+        },
+        {
+          "row": 42,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Dopravný prostriedok: Autobus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "row": 4,
+      "key": "1",
+      "description": "ide v pondelok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "monday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 5,
+      "key": "2",
+      "description": "ide v utorok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "tuesday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 6,
+      "key": "3",
+      "description": "ide v stredu",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "wednesday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 7,
+      "key": "4",
+      "description": "ide vo štvrtok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "thursday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 8,
+      "key": "5",
+      "description": "ide v piatok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "friday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 9,
+      "key": "6",
+      "description": "ide v sobotu",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "saturday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 10,
+      "key": "7",
+      "description": "ide v nedeľu",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "sunday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 11,
+      "key": "§",
+      "description": "v označených zastávkach nie je povolený nástup za účelom prepravy do zhodne označených zastávok",
+      "rule": null
+    },
+    {
+      "row": 12,
+      "key": "A",
+      "description": "v označených zastávkach nie je povolený nástup za účelom prepravy do zhodne označených zastávok",
+      "rule": null
+    },
+    {
+      "row": 13,
+      "key": "B",
+      "description": "v označených zastávkach nie je povolený nástup za účelom prepravy do zhodne označených zastávok",
+      "rule": null
+    },
+    {
+      "row": 14,
+      "key": "C",
+      "description": "v označených zastávkach nie je povolený nástup za účelom prepravy do zhodne označených zastávok",
+      "rule": null
+    },
+    {
+      "row": 15,
+      "key": "(",
+      "description": "spoj zastavuje iba pre vystupovanie",
+      "rule": null
+    },
+    {
+      "row": 16,
+      "key": ")",
+      "description": "spoj zastavuje iba pre nastupovanie",
+      "rule": null
+    },
+    {
+      "row": 17,
+      "key": "CLO",
+      "description": "hraničný prechod s colným a pasovým odbavením; nieje zastávkou pre nástup a výstup cestujúcich",
+      "rule": null
+    },
+    {
+      "row": 18,
+      "key": "MHD",
+      "description": "možnosť prestupu na mestskú hromadnú dopravu",
+      "rule": null
+    },
+    {
+      "row": 19,
+      "key": "40",
+      "description": "nejde od 20.4.26 do 31.5.26, od 26.10.26 do 20.12.26, od 4.1.27 do 28.3.27",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "does_not_operate",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-04-20",
+                    "to": "2026-05-31"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2026-10-26",
+                    "to": "2026-12-20"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-01-04",
+                    "to": "2027-03-28"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "notes": null,
+  "diagnostics": []
+}

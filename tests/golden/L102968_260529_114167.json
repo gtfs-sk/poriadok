@@ -1,0 +1,1748 @@
+{
+  "line": {
+    "raw_title": "Linka číslo 102968",
+    "line_number": "102968",
+    "variant": null,
+    "route_name": "/000116 Praha – Brno – Bratislava – Zadar – Split",
+    "raw_validity": "Platí od 29.05.2026 do 26.05.2027",
+    "validity": {
+      "from": "2026-05-29",
+      "to": "2027-05-26"
+    }
+  },
+  "directions": [
+    {
+      "sheet_name": "Smer tam",
+      "kind": "forward",
+      "subtitle": null,
+      "stops": [
+        {
+          "row": 5,
+          "stop_number": "1",
+          "raw_stop": "Praha,,ÚAN Florenc;H BB WC MHD U",
+          "name": "Praha,,ÚAN Florenc",
+          "signs": [
+            "H",
+            "BB",
+            "WC",
+            "MHD",
+            "U"
+          ],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 6,
+          "stop_number": "2",
+          "raw_stop": "Brno,,Benešova tř.hotel GRAND",
+          "name": "Brno,,Benešova tř.hotel GRAND",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 7,
+          "stop_number": "3",
+          "raw_stop": "Břeclav,,CLO D2;CLO",
+          "name": "Břeclav,,CLO D2",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 8,
+          "stop_number": "4",
+          "raw_stop": "Brodské,,št.hr.CLO;CLO",
+          "name": "Brodské,,št.hr.CLO",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 9,
+          "stop_number": "5",
+          "raw_stop": "Bratislava,,AS;MHD",
+          "name": "Bratislava,,AS",
+          "signs": [
+            "MHD"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 10,
+          "stop_number": "6",
+          "raw_stop": "Bratislava,Rusovce,št.hr.CLO;CLO",
+          "name": "Bratislava,Rusovce,št.hr.CLO",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 11,
+          "stop_number": "7",
+          "raw_stop": "Rajka,,oh.ZOLL E75;CLO",
+          "name": "Rajka,,oh.ZOLL E75",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 12,
+          "stop_number": "8",
+          "raw_stop": "Letenye,,ZOLL E65;CLO",
+          "name": "Letenye,,ZOLL E65",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 13,
+          "stop_number": "9",
+          "raw_stop": "Goričan,,ZOLL E65;CLO",
+          "name": "Goričan,,ZOLL E65",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 14,
+          "stop_number": "10",
+          "raw_stop": "Zadar,,aut.kolodvor",
+          "name": "Zadar,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 15,
+          "stop_number": "11",
+          "raw_stop": "Sukošan,,dr. Franje Tuďmana",
+          "name": "Sukošan,,dr. Franje Tuďmana",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 16,
+          "stop_number": "12",
+          "raw_stop": "Biograd na Moru,,aut.kolodvor",
+          "name": "Biograd na Moru,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 17,
+          "stop_number": "13",
+          "raw_stop": "Pakoštane;)",
+          "name": "Pakoštane",
+          "signs": [
+            ")"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 18,
+          "stop_number": "14",
+          "raw_stop": "Pakoštane;(",
+          "name": "Pakoštane",
+          "signs": [
+            "("
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 19,
+          "stop_number": "15",
+          "raw_stop": "Vodice,,aut.kolodvor",
+          "name": "Vodice,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 20,
+          "stop_number": "16",
+          "raw_stop": "Šibenik,,aut.kolodvor",
+          "name": "Šibenik,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 21,
+          "stop_number": "17",
+          "raw_stop": "Primošten,,aut.kolodvor",
+          "name": "Primošten,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 22,
+          "stop_number": "18",
+          "raw_stop": "Trogir,,aut.kolodvor",
+          "name": "Trogir,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 23,
+          "stop_number": "19",
+          "raw_stop": "Split,,aut.kolodvor",
+          "name": "Split,,aut.kolodvor",
+          "signs": [],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        }
+      ],
+      "trips": [
+        {
+          "number": 1,
+          "raw_header": "Spoj 1",
+          "column": "D",
+          "signs": [
+            "2",
+            "5",
+            "7",
+            "10"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "16:30",
+                "signs": [],
+                "value": {
+                  "time": "16:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "19:15",
+                "signs": [],
+                "value": {
+                  "time": "19:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "20:10",
+                "signs": [],
+                "value": {
+                  "time": "20:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "20:15",
+                "signs": [],
+                "value": {
+                  "time": "20:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:30",
+                "signs": [],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:50",
+                "signs": [],
+                "value": {
+                  "time": "21:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:51",
+                "signs": [],
+                "value": {
+                  "time": "21:51"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "1:10",
+                "signs": [],
+                "value": {
+                  "time": "01:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "1:15",
+                "signs": [],
+                "value": {
+                  "time": "01:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 6:10",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "06:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 6:20",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "06:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 6:50",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "06:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "~",
+                "signs": [],
+                "value": "rerouted"
+              }
+            },
+            {
+              "present": {
+                "raw": "T 7:00",
+                "signs": [
+                  "T"
+                ],
+                "value": {
+                  "time": "07:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 7:35",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "07:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 7:50",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "07:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 8:30",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "08:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 9:00",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "09:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "9:30",
+                "signs": [],
+                "value": {
+                  "time": "09:30"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "raw_header": "Spoj 3",
+          "column": "E",
+          "signs": [
+            "11"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "16:30",
+                "signs": [],
+                "value": {
+                  "time": "16:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "19:15",
+                "signs": [],
+                "value": {
+                  "time": "19:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "20:10",
+                "signs": [],
+                "value": {
+                  "time": "20:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "20:15",
+                "signs": [],
+                "value": {
+                  "time": "20:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:30",
+                "signs": [],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:50",
+                "signs": [],
+                "value": {
+                  "time": "21:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "21:51",
+                "signs": [],
+                "value": {
+                  "time": "21:51"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "1:10",
+                "signs": [],
+                "value": {
+                  "time": "01:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "1:15",
+                "signs": [],
+                "value": {
+                  "time": "01:15"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 6:10",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "06:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 6:20",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "06:20"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 6:50",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "06:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "~",
+                "signs": [],
+                "value": "rerouted"
+              }
+            },
+            {
+              "present": {
+                "raw": "T 7:00",
+                "signs": [
+                  "T"
+                ],
+                "value": {
+                  "time": "07:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 7:35",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "07:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 7:50",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "07:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 8:30",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "08:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T( 9:00",
+                "signs": [
+                  "T",
+                  "("
+                ],
+                "value": {
+                  "time": "09:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "9:30",
+                "signs": [],
+                "value": {
+                  "time": "09:30"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "aux_columns": [
+        {
+          "column": "F",
+          "label": "km",
+          "cells": [
+            {
+              "row": 5,
+              "raw": "0"
+            },
+            {
+              "row": 6,
+              "raw": "209"
+            },
+            {
+              "row": 7,
+              "raw": "273"
+            },
+            {
+              "row": 8,
+              "raw": "275"
+            },
+            {
+              "row": 9,
+              "raw": "344"
+            },
+            {
+              "row": 10,
+              "raw": "360"
+            },
+            {
+              "row": 11,
+              "raw": "361"
+            },
+            {
+              "row": 12,
+              "raw": "633"
+            },
+            {
+              "row": 13,
+              "raw": "639"
+            },
+            {
+              "row": 14,
+              "raw": "1023"
+            },
+            {
+              "row": 15,
+              "raw": "1034"
+            },
+            {
+              "row": 16,
+              "raw": "1052"
+            },
+            {
+              "row": 17,
+              "raw": "~"
+            },
+            {
+              "row": 18,
+              "raw": "1061"
+            },
+            {
+              "row": 19,
+              "raw": "1091"
+            },
+            {
+              "row": 20,
+              "raw": "1104"
+            },
+            {
+              "row": 21,
+              "raw": "1132"
+            },
+            {
+              "row": 22,
+              "raw": "1165"
+            },
+            {
+              "row": 23,
+              "raw": "1194"
+            }
+          ]
+        }
+      ],
+      "trailing": [
+        {
+          "row": 25,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Prepravu zabezpečuje: STUDENT AGENCY k.s., náměstí Svobody 86/17, 602 00 Brno, tel. 222 222 221, www.regiojet.cz"
+            }
+          ]
+        },
+        {
+          "row": 27,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Dopravný prostriedok: Autobus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet_name": "Smer späť",
+      "kind": "return",
+      "subtitle": "opačný smer",
+      "stops": [
+        {
+          "row": 5,
+          "stop_number": "19",
+          "raw_stop": "Split,,aut.kolodvor",
+          "name": "Split,,aut.kolodvor",
+          "signs": [],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 6,
+          "stop_number": "18",
+          "raw_stop": "Trogir,,aut.kolodvor",
+          "name": "Trogir,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 7,
+          "stop_number": "17",
+          "raw_stop": "Primošten,,aut.kolodvor",
+          "name": "Primošten,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 8,
+          "stop_number": "16",
+          "raw_stop": "Šibenik,,aut.kolodvor",
+          "name": "Šibenik,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 9,
+          "stop_number": "15",
+          "raw_stop": "Vodice,,aut.kolodvor",
+          "name": "Vodice,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 10,
+          "stop_number": "14",
+          "raw_stop": "Pakoštane;(",
+          "name": "Pakoštane",
+          "signs": [
+            "("
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 11,
+          "stop_number": "13",
+          "raw_stop": "Pakoštane;)",
+          "name": "Pakoštane",
+          "signs": [
+            ")"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 12,
+          "stop_number": "12",
+          "raw_stop": "Biograd na Moru,,aut.kolodvor",
+          "name": "Biograd na Moru,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 13,
+          "stop_number": "11",
+          "raw_stop": "Sukošan,,dr. Franje Tuďmana",
+          "name": "Sukošan,,dr. Franje Tuďmana",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 14,
+          "stop_number": "10",
+          "raw_stop": "Zadar,,aut.kolodvor",
+          "name": "Zadar,,aut.kolodvor",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 15,
+          "stop_number": "9",
+          "raw_stop": "Goričan,,ZOLL E65;CLO",
+          "name": "Goričan,,ZOLL E65",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 16,
+          "stop_number": "8",
+          "raw_stop": "Letenye,,ZOLL E65;CLO",
+          "name": "Letenye,,ZOLL E65",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 17,
+          "stop_number": "7",
+          "raw_stop": "Rajka,,oh.ZOLL E75;CLO",
+          "name": "Rajka,,oh.ZOLL E75",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 18,
+          "stop_number": "6",
+          "raw_stop": "Bratislava,Rusovce,št.hr.CLO;CLO",
+          "name": "Bratislava,Rusovce,št.hr.CLO",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 19,
+          "stop_number": "5",
+          "raw_stop": "Bratislava,,AS;MHD",
+          "name": "Bratislava,,AS",
+          "signs": [
+            "MHD"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 20,
+          "stop_number": "4",
+          "raw_stop": "Brodské,,št.hr.CLO;CLO",
+          "name": "Brodské,,št.hr.CLO",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 21,
+          "stop_number": "3",
+          "raw_stop": "Břeclav,,CLO D2;CLO",
+          "name": "Břeclav,,CLO D2",
+          "signs": [
+            "CLO"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 22,
+          "stop_number": "2",
+          "raw_stop": "Brno,,Benešova tř.hotel GRAND",
+          "name": "Brno,,Benešova tř.hotel GRAND",
+          "signs": [],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 23,
+          "stop_number": "1",
+          "raw_stop": "Praha,,ÚAN Florenc;H BB WC MHD U",
+          "name": "Praha,,ÚAN Florenc",
+          "signs": [
+            "H",
+            "BB",
+            "WC",
+            "MHD",
+            "U"
+          ],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        }
+      ],
+      "trips": [
+        {
+          "number": 2,
+          "raw_header": "Spoj 2",
+          "column": "D",
+          "signs": [
+            "1",
+            "3",
+            "6",
+            "12"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "20:30",
+                "signs": [],
+                "value": {
+                  "time": "20:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 21:00",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "21:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 21:30",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 22:10",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "22:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 22:25",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "22:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "~",
+                "signs": [],
+                "value": "rerouted"
+              }
+            },
+            {
+              "present": {
+                "raw": "T 23:00",
+                "signs": [
+                  "T"
+                ],
+                "value": {
+                  "time": "23:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 23:10",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "23:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 23:40",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "23:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 23:50",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "23:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:45",
+                "signs": [],
+                "value": {
+                  "time": "04:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:50",
+                "signs": [],
+                "value": {
+                  "time": "04:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:05",
+                "signs": [],
+                "value": {
+                  "time": "08:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:06",
+                "signs": [],
+                "value": {
+                  "time": "08:06"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:30",
+                "signs": [],
+                "value": {
+                  "time": "08:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "9:50",
+                "signs": [],
+                "value": {
+                  "time": "09:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "9:55",
+                "signs": [],
+                "value": {
+                  "time": "09:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "10:30",
+                "signs": [],
+                "value": {
+                  "time": "10:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:00",
+                "signs": [],
+                "value": {
+                  "time": "13:00"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "raw_header": "Spoj 4",
+          "column": "E",
+          "signs": [
+            "13"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "20:30",
+                "signs": [],
+                "value": {
+                  "time": "20:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 21:00",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "21:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 21:30",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "21:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 22:10",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "22:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 22:25",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "22:25"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "~",
+                "signs": [],
+                "value": "rerouted"
+              }
+            },
+            {
+              "present": {
+                "raw": "T 23:00",
+                "signs": [
+                  "T"
+                ],
+                "value": {
+                  "time": "23:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 23:10",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "23:10"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 23:40",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "23:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "T) 23:50",
+                "signs": [
+                  "T",
+                  ")"
+                ],
+                "value": {
+                  "time": "23:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:45",
+                "signs": [],
+                "value": {
+                  "time": "04:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:50",
+                "signs": [],
+                "value": {
+                  "time": "04:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:05",
+                "signs": [],
+                "value": {
+                  "time": "08:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:06",
+                "signs": [],
+                "value": {
+                  "time": "08:06"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "8:30",
+                "signs": [],
+                "value": {
+                  "time": "08:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "9:50",
+                "signs": [],
+                "value": {
+                  "time": "09:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "9:55",
+                "signs": [],
+                "value": {
+                  "time": "09:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "10:30",
+                "signs": [],
+                "value": {
+                  "time": "10:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "13:00",
+                "signs": [],
+                "value": {
+                  "time": "13:00"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "aux_columns": [
+        {
+          "column": "F",
+          "label": "km",
+          "cells": [
+            {
+              "row": 5,
+              "raw": "0"
+            },
+            {
+              "row": 6,
+              "raw": "29"
+            },
+            {
+              "row": 7,
+              "raw": "62"
+            },
+            {
+              "row": 8,
+              "raw": "90"
+            },
+            {
+              "row": 9,
+              "raw": "103"
+            },
+            {
+              "row": 10,
+              "raw": "~"
+            },
+            {
+              "row": 11,
+              "raw": "133"
+            },
+            {
+              "row": 12,
+              "raw": "142"
+            },
+            {
+              "row": 13,
+              "raw": "160"
+            },
+            {
+              "row": 14,
+              "raw": "171"
+            },
+            {
+              "row": 15,
+              "raw": "555"
+            },
+            {
+              "row": 16,
+              "raw": "561"
+            },
+            {
+              "row": 17,
+              "raw": "833"
+            },
+            {
+              "row": 18,
+              "raw": "834"
+            },
+            {
+              "row": 19,
+              "raw": "850"
+            },
+            {
+              "row": 20,
+              "raw": "919"
+            },
+            {
+              "row": 21,
+              "raw": "921"
+            },
+            {
+              "row": 22,
+              "raw": "985"
+            },
+            {
+              "row": 23,
+              "raw": "1194"
+            }
+          ]
+        }
+      ],
+      "trailing": [
+        {
+          "row": 25,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Prepravu zabezpečuje: STUDENT AGENCY k.s., náměstí Svobody 86/17, 602 00 Brno, tel. 222 222 221, www.regiojet.cz"
+            }
+          ]
+        },
+        {
+          "row": 27,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Dopravný prostriedok: Autobus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "row": 4,
+      "key": "1",
+      "description": "ide v pondelok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "monday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 5,
+      "key": "2",
+      "description": "ide v utorok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "tuesday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 6,
+      "key": "3",
+      "description": "ide v stredu",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "wednesday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 7,
+      "key": "5",
+      "description": "ide v piatok",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "friday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 8,
+      "key": "6",
+      "description": "ide v sobotu",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "saturday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 9,
+      "key": "7",
+      "description": "ide v nedeľu",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "sunday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 10,
+      "key": "~",
+      "description": "spoj ide po inej trase",
+      "rule": null
+    },
+    {
+      "row": 11,
+      "key": "(",
+      "description": "spoj zastavuje iba pre vystupovanie",
+      "rule": null
+    },
+    {
+      "row": 12,
+      "key": "(",
+      "description": "zastávka len pre výstup",
+      "rule": null
+    },
+    {
+      "row": 13,
+      "key": ")",
+      "description": "spoj zastavuje iba pre nastupovanie",
+      "rule": null
+    },
+    {
+      "row": 14,
+      "key": ")",
+      "description": "zastávka len pre nástup",
+      "rule": null
+    },
+    {
+      "row": 15,
+      "key": "CLO",
+      "description": "hraničný prechod s colným a pasovým odbavením; nieje zastávkou pre nástup a výstup cestujúcich",
+      "rule": null
+    },
+    {
+      "row": 16,
+      "key": "BB",
+      "description": "zastávka je bezbariérovo prístupná",
+      "rule": null
+    },
+    {
+      "row": 17,
+      "key": "WC",
+      "description": "verejne prístupné WC v objekte zastávky",
+      "rule": null
+    },
+    {
+      "row": 18,
+      "key": "H",
+      "description": "občerstvenie/reštaurácia v objekte zastávky",
+      "rule": null
+    },
+    {
+      "row": 19,
+      "key": "MHD",
+      "description": "možnosť prestupu na mestskú hromadnú dopravu",
+      "rule": null
+    },
+    {
+      "row": 20,
+      "key": "U",
+      "description": "zastávka s možnosťou prestupu na metro",
+      "rule": null
+    },
+    {
+      "row": 21,
+      "key": "10",
+      "description": "ide od 29.5.26 do 12.6.26, od 7.9.26 do 20.9.26",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "operates",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-05-29",
+                    "to": "2026-06-12"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2026-09-07",
+                    "to": "2026-09-20"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 22,
+      "key": "11",
+      "description": "ide od 13.6.26 do 6.9.26",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "operates",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-06-13",
+                    "to": "2026-09-06"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 23,
+      "key": "12",
+      "description": "ide od 30.5.26 do 13.6.26, od 8.9.26 do 21.9.26",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "operates",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-05-30",
+                    "to": "2026-06-13"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2026-09-08",
+                    "to": "2026-09-21"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 24,
+      "key": "13",
+      "description": "ide od 14.6.26 do 7.9.26",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "operates",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-06-14",
+                    "to": "2026-09-07"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 25,
+      "key": "T",
+      "description": "spoj 1, 2, 3 a 4 Pouze na objednání",
+      "rule": null
+    }
+  ],
+  "notes": [
+    {
+      "row": 4,
+      "column": "A",
+      "raw": "International bus service with licensed transport in the Czech Republic. The interstate transport is not licensed in Slovakia, Hungary and Croatia."
+    },
+    {
+      "row": 5,
+      "column": "A",
+      "raw": "Na lince platí tarif vyhlášený dopravcem. Informace o tarifu jsou zveřejněny ve vozidlech."
+    },
+    {
+      "row": 6,
+      "column": "A",
+      "raw": "There is a valid tariff set by the carrier. The information about the tariff are published in busses."
+    },
+    {
+      "row": 7,
+      "column": "A",
+      "raw": "Vnitrostátní přeprava na území České republiky povolena. Vnitrostátní přeprava na území Slovenska, Maďarska a Chorvatska není povolena."
+    }
+  ],
+  "diagnostics": []
+}
