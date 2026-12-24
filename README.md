@@ -1,14 +1,26 @@
-# poriadok-cis
+**poriadok-cis** is a Rust parser for Slovak CIS CP timetable XLSX files published on [portal.cp.sk](http://portal.cp.sk/). It takes a workbook and turns it into a typed, JSON-serialisable structure with raw source values and useful diagnostics.
 
-A typed Rust parser for Slovak **CIS CP** timetable XLSX workbooks published on
-[`portal.cp.sk`](http://portal.cp.sk/).
+Only the parser lives here — downloading files, matching stops and generating GTFS are not part of this repository.
 
-It is a library crate plus the `poriadok-cis` CLI binary. The crate is scoped
-to parsing only: it turns a CIS CP XLSX workbook into a typed JSON-serialisable
-IR with diagnostics. Downloading files, stop matching and GTFS generation are
-not part of this repository.
+### Quick start
 
-## How it works
+```sh
+cargo install --path .
+poriadok-cis parse timetable.xlsx --pretty
+```
+
+Or run it straight from the repository:
+
+```sh
+cargo run -- parse timetable.xlsx --pretty
+cargo run -- parse timetable.xlsx --output timetable.json
+```
+
+The timetable is printed as JSON to stdout (or written to `--output`). Diagnostics go to stderr as `SEVERITY CODE SHEET!CELL: message`, where severity is lowercase (`error`, `warning`, `info`) and the location is omitted when unknown.
+
+Exit codes: `0` when there are no `error` diagnostics, `1` for error diagnostics / an unreadable workbook / I/O failure, `2` for CLI usage errors.
+
+### How it works
 
 ```mermaid
 flowchart LR
@@ -33,10 +45,10 @@ flowchart LR
     DIAG --> OUT
 ```
 
-The parser is deterministic and offline. It streams only recognised sheets
-with calamine's sparse cell reader, keeps raw source strings next to parsed
-values, and reports unexpected input as diagnostics instead of silently
-guessing or dropping data.
+The parser is deterministic and offline. It streams only recognised sheets with [calamine](https://github.com/tafia/calamine)'s sparse cell reader, keeps the original strings next to parsed values, and reports anything unexpected as a diagnostic instead of silently guessing or dropping it.
+
+<details>
+<summary>Data model</summary>
 
 ```mermaid
 classDiagram
@@ -109,9 +121,11 @@ classDiagram
     SignDefinition *-- SignRule
 ```
 
-## Input format
+</details>
 
-A CIS CP XLSX workbook uses a fixed template:
+### What it parses
+
+A CIS CP workbook uses a fixed template:
 
 | Sheet | Purpose |
 | --- | --- |
@@ -119,7 +133,7 @@ A CIS CP XLSX workbook uses a fixed template:
 | `Vysvetlenie značiek` | Sign key → explanation, including date and weekday rules |
 | `Poznámky` (optional) | Free-text notes |
 
-Direction sheet anchors:
+Direction sheets are anchored like this:
 
 | Cell / row | Meaning |
 | --- | --- |
@@ -127,12 +141,12 @@ Direction sheet anchors:
 | `C1` | Route name |
 | `A2` | `Platí od <date> do <date>` (Slovak `d.m.yy` / `d.m.yyyy` dates) |
 | `C2` | Optional subtitle (e.g. `opačný smer`) |
-| Row 3, from `D` | `Spoj <n>` trip headers; any other non-empty header (`km`, `TPZ`, …) is kept as an auxiliary column |
+| Row 3, from `D` | `Spoj <n>` trip headers; any other non-empty header (`km`, `TPZ`, …) becomes an auxiliary column |
 | Row 4 | Per-trip sign tokens |
 | Rows 5+ | Stop rows: `A` stop number (`Tč`), `B` `<name>[;<facility signs>]`, `C` optional `odjazd` / `príjazd`, trip cells in the trip columns |
 | After stops | Footer rows (`Prepravu zabezpečuje: …`, `Dopravný prostriedok: …`) preserved as trailing rows |
 
-Trip cells support sparse presence, markers and inline signs:
+Trip cells can be plain times, markers, inline signs or empty:
 
 ```text
 17:35            plain departure/arrival time
@@ -146,8 +160,7 @@ M ~              sign "M" + rerouted marker
 (absent)         the trip does not serve that stop row
 ```
 
-Sign explanations are parsed into structured rules when the wording matches
-known CIS CP forms:
+Sign explanations are turned into structured rules when the wording matches known CIS CP forms:
 
 ```text
 ide v pondelok                 → Weekday [Monday], Operates
@@ -159,20 +172,15 @@ ide len 24.12.26               → Date [Day], Operates, Only
 nejde 24.12.26 ide tiež 28.12.26 → two Date clauses
 ```
 
-Free-text explanations (`spoj ide po inej trase`, facility descriptions,
-`spoj N Tč M: …`) stay as raw text with `rule: null`. Duplicate sign keys are
-normal in CIS CP (per-trip scoped notes); all definitions are kept and the
-first definition wins for tokenisation.
+Free-text explanations (`spoj ide po inej trase`, facility descriptions, `spoj N Tč M: …`) stay as raw text with `rule: null`. Duplicate sign keys are normal in CIS CP (per-trip scoped notes); all definitions are kept and the first definition wins for tokenisation.
 
-## Diagnostics
+### Diagnostics
 
-Every issue is a `Diagnostic` with `severity`, a stable dotted `code`,
-`message` and optional `sheet`, `cell`, `row`. Input is never silently
-repaired.
+Issues are reported as diagnostics with a `severity`, a stable dotted `code`, a `message` and optional `sheet`, `cell`, `row`:
 
 | Code | Severity | Trigger |
 | --- | --- | --- |
-| `sheet.missing` | Warning | Missing direction sheet, signs sheet or (non-optional) expected sheet |
+| `sheet.missing` | Warning | Missing direction sheet or signs sheet |
 | `sheet.unrecognized` | Info | Unknown sheet name in the workbook |
 | `sheet.noncanonical` | Info | Known sheet matched only after trimming/case folding |
 | `header.line_title` | Error | `A1` missing or not matching `Linka číslo …` |
@@ -191,53 +199,11 @@ repaired.
 | `time.sign_unknown` | Warning | Inline sign chunk matches no sign key (chunk kept) |
 | `trip.sign_unknown` | Warning | Row-4 trip sign matches no sign key (token kept) |
 
-Only unreadable/over-limit workbooks and workbooks without a recognised
-direction sheet are fatal `ParseError`s; everything else is returned in
-`Timetable::diagnostics`.
+Only unreadable/over-limit workbooks and workbooks without a recognised direction sheet are fatal `ParseError`s. Everything else is returned in `Timetable::diagnostics`.
 
-The parser accepts at most 10 000 rows, 512 columns and 200 000 non-empty cells
-per recognised sheet; a workbook exceeding those limits fails with
-`ParseError::Xlsx` before large allocations can happen.
+Sheets are capped at 10 000 rows, 512 columns and 200 000 non-empty cells; a workbook over the limit fails with `ParseError::Xlsx` before large allocations can happen.
 
-## CLI
-
-```sh
-cargo run -- parse timetable.xlsx --pretty
-cargo run -- parse timetable.xlsx --output timetable.json
-cargo install --path .
-poriadok-cis parse timetable.xlsx --pretty
-```
-
-- Timetable IR is written as JSON to stdout (or `--output PATH`).
-- Diagnostics go to stderr as `SEVERITY CODE SHEET!CELL: message`; `SEVERITY`
-  is lowercase (`error`, `warning`, `info`) and the location is omitted when
-  unknown (`SEVERITY CODE: message`).
-- Exit codes: `0` = no `error` diagnostics, `1` = error diagnostics, fatal
-  `ParseError` or I/O failure, `2` = CLI usage error.
-
-Abridged example output:
-
-```json
-{
-  "line": {
-    "raw_title": "Linka číslo 709702",
-    "line_number": "709702",
-    "variant": null,
-    "route_name": "/000217 Plzeň-Praha-Poprad-Spišská Nová Ves-Levoča-Prešov-Vranov n.T.-Strážske-Michalovce-Humenné-Snina",
-    "raw_validity": "Platí od 04.06.2026 do 31.08.2027",
-    "validity": {
-      "from": "2026-06-04",
-      "to": "2027-08-31"
-    }
-  },
-  "directions": [ ... ],
-  "signs": [ ... ],
-  "notes": [ ... ],
-  "diagnostics": []
-}
-```
-
-## Library
+### Library
 
 ```rust
 use poriadok_cis::parse;
@@ -261,22 +227,42 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-Public modules:
+The public surface is `poriadok_cis::model` (the IR types), `poriadok_cis::diagnostic` (`Diagnostic`, `Severity`, `ParseError` and `codes`) and `poriadok_cis::parse`.
 
-- `poriadok_cis::model` — typed IR (`Timetable`, `LineHeader`, `Direction`,
-  `Trip`, `StopRow`, `StopCall`, `TimeCell`, `TimeValue`, `SignDefinition`,
-  `SignRule`, `AuxColumn`, `TrailingRow`, `NoteLine`, …)
-- `poriadok_cis::diagnostic` — `Diagnostic`, `Severity`, `ParseError` and
-  stable `codes` constants
-- `poriadok_cis::parse(bytes: &[u8]) -> Result<Timetable, ParseError>`
-
-Run the included example to print a human-readable summary of a file:
+Want to see a summary of a file instead of raw JSON? There's an example for that:
 
 ```sh
 cargo run --example inspect -- tests/fixtures/L709702_260604_114717.xlsx
 ```
 
-## Development
+<details>
+<summary>Abridged JSON output</summary>
+
+```json
+{
+  "line": {
+    "raw_title": "Linka číslo 709702",
+    "line_number": "709702",
+    "variant": null,
+    "route_name": "/000217 Plzeň-Praha-Poprad-Spišská Nová Ves-Levoča-Prešov-Vranov n.T.-Strážske-Michalovce-Humenné-Snina",
+    "raw_validity": "Platí od 04.06.2026 do 31.08.2027",
+    "validity": {
+      "from": "2026-06-04",
+      "to": "2027-08-31"
+    }
+  },
+  "directions": [ ... ],
+  "signs": [ ... ],
+  "notes": [ ... ],
+  "diagnostics": []
+}
+```
+
+</details>
+
+### Development
+
+[rust](https://rust-lang.org) is required; the easiest way to get it is [rustup](https://rustup.rs).
 
 ```sh
 cargo fmt --all
@@ -284,19 +270,19 @@ cargo clippy --all-targets -- -D warnings
 cargo test
 ```
 
-The test suite covers unit-level parsing, synthetic edge cases, malformed
-input, resource limits, serde round-trips, CLI behaviour and golden JSON
-snapshots for six real CIS CP files. Golden snapshots are refreshed
-deliberately after an intentional IR change:
+The tests cover unit-level parsing, synthetic edge cases, malformed input, resource limits, serde round-trips, CLI behaviour and golden JSON snapshots for six real CIS CP files.
+
+<details>
+<summary>Updating golden snapshots</summary>
+
+Golden snapshots are refreshed deliberately after an intentional IR change:
 
 ```sh
 UPDATE_GOLDEN=1 cargo test --test golden
 ```
 
-CI runs formatting, clippy and tests on pushes to `main` and on pull requests.
+</details>
 
-## License and fixtures
+### License
 
-Code is MIT-licensed (see [`LICENSE`](LICENSE)). Real CIS CP XLSX test fixtures
-and their source URLs are documented in
-[`tests/fixtures/README.md`](tests/fixtures/README.md).
+MIT (see [LICENSE](LICENSE)). Real CIS CP test fixtures and their source URLs are documented in [tests/fixtures/README.md](tests/fixtures/README.md).
