@@ -1,7 +1,8 @@
 use std::collections::HashSet;
 
 use super::cell::{parse_row4_signs, parse_time_cell};
-use crate::diagnostic::{Diagnostic, Severity};
+use super::signs::SignVocabulary;
+use crate::diagnostic::{Diagnostic, Severity, codes};
 use crate::grid::{SheetGrid, col_index, col_name};
 use crate::model::{
     AuxCell, AuxColumn, Direction, DirectionKind, StopCall, StopNote, StopRow, TextCell,
@@ -17,7 +18,7 @@ struct TripColumn {
 pub(crate) fn parse_direction(
     sheet: &SheetGrid,
     kind: DirectionKind,
-    vocabulary: &[String],
+    vocabulary: &SignVocabulary,
     diags: &mut Vec<Diagnostic>,
 ) -> Direction {
     let first_col = col_index("D");
@@ -29,7 +30,7 @@ pub(crate) fn parse_direction(
         diags.push(
             Diagnostic::new(
                 Severity::Warning,
-                "layout.stop_header",
+                codes::LAYOUT_STOP_HEADER,
                 format!("A3 is {:?}, expected \"Tč\"", stop_header.trim()),
             )
             .at_sheet(&sheet.name)
@@ -56,7 +57,7 @@ pub(crate) fn parse_direction(
                 diags.push(
                     Diagnostic::new(
                         Severity::Warning,
-                        "trip.duplicate_number",
+                        codes::TRIP_DUPLICATE_NUMBER,
                         format!("duplicate trip number {number} in row 3"),
                     )
                     .at_sheet(&sheet.name)
@@ -77,7 +78,7 @@ pub(crate) fn parse_direction(
         diags.push(
             Diagnostic::new(
                 Severity::Warning,
-                "layout.no_trips",
+                codes::LAYOUT_NO_TRIPS,
                 "row 3 contains no \"Spoj <n>\" trip headers",
             )
             .at_sheet(&sheet.name)
@@ -110,7 +111,7 @@ pub(crate) fn parse_direction(
                 diags.push(
                     Diagnostic::new(
                         Severity::Warning,
-                        "stop.note_unknown",
+                        codes::STOP_NOTE_UNKNOWN,
                         format!("unknown stop note: {other:?}"),
                     )
                     .at_sheet(&sheet.name)
@@ -124,7 +125,7 @@ pub(crate) fn parse_direction(
             diags.push(
                 Diagnostic::new(
                     Severity::Error,
-                    "stop.missing_name",
+                    codes::STOP_MISSING_NAME,
                     "stop row has no name before ';'",
                 )
                 .at_sheet(&sheet.name)
@@ -174,7 +175,9 @@ pub(crate) fn parse_direction(
         }
         let mut cells = Vec::new();
         for col in columns {
-            if let Some(raw) = sheet.text(current_row, col, diags) {
+            if let Some(raw) = sheet.text(current_row, col, diags)
+                && !raw.trim().is_empty()
+            {
                 cells.push(TextCell {
                     column: col_name(col),
                     raw,
@@ -250,7 +253,12 @@ pub(crate) fn parse_stop_stem(raw: &str) -> (String, Vec<String>) {
 }
 
 fn parse_trip_header(text: &str) -> Option<u32> {
-    let rest = text.strip_prefix("Spoj")?.trim();
+    let rest = text.strip_prefix("Spoj")?;
+    let first = rest.chars().next()?;
+    if !first.is_whitespace() {
+        return None;
+    }
+    let rest = rest.trim();
     if rest.is_empty() || !rest.bytes().all(|byte| byte.is_ascii_digit()) {
         return None;
     }
@@ -265,6 +273,7 @@ mod tests {
     use crate::diagnostic::Severity;
     use crate::grid::{Cell, CellKind, SheetGrid};
     use crate::model::{DirectionKind, StopCall, StopNote, TimeValue};
+    use crate::parse::signs::SignVocabulary;
 
     fn col_name(mut col: u32) -> String {
         let mut letters = Vec::new();
@@ -294,8 +303,8 @@ mod tests {
         }
     }
 
-    fn vocab(keys: &[&str]) -> Vec<String> {
-        keys.iter().map(|key| (*key).to_owned()).collect()
+    fn vocab(keys: &[&str]) -> SignVocabulary {
+        SignVocabulary::from_keys(keys.iter().map(|key| (*key).to_owned()))
     }
 
     #[test]
@@ -359,7 +368,12 @@ mod tests {
         );
         let mut diags = Vec::new();
 
-        let direction = parse_direction(&grid, DirectionKind::Forward, &[], &mut diags);
+        let direction = parse_direction(
+            &grid,
+            DirectionKind::Forward,
+            &SignVocabulary::default(),
+            &mut diags,
+        );
 
         assert_eq!(direction.trips.len(), 2);
         assert!(
@@ -394,7 +408,12 @@ mod tests {
         );
         let mut diags = Vec::new();
 
-        let direction = parse_direction(&grid, DirectionKind::Forward, &[], &mut diags);
+        let direction = parse_direction(
+            &grid,
+            DirectionKind::Forward,
+            &SignVocabulary::default(),
+            &mut diags,
+        );
 
         assert_eq!(direction.stops.len(), 2);
         assert_eq!(direction.aux_columns.len(), 2);
@@ -424,6 +443,37 @@ mod tests {
     }
 
     #[test]
+    fn trailing_rows_skip_whitespace_only_cells() {
+        let grid = sheet(
+            "Smer tam",
+            &[
+                (3, 1, "Tč"),
+                (3, 4, "Spoj 1"),
+                (5, 1, "1"),
+                (5, 2, "stop 1"),
+                (5, 4, "7:00"),
+                (7, 1, "footer in A"),
+                (7, 2, "   "),
+                (8, 3, "   "),
+            ],
+        );
+        let mut diags = Vec::new();
+
+        let direction = parse_direction(
+            &grid,
+            DirectionKind::Forward,
+            &SignVocabulary::default(),
+            &mut diags,
+        );
+
+        assert_eq!(direction.trailing.len(), 1);
+        assert_eq!(direction.trailing[0].row, 7);
+        assert_eq!(direction.trailing[0].cells.len(), 1);
+        assert_eq!(direction.trailing[0].cells[0].column, "A");
+        assert_eq!(direction.trailing[0].cells[0].raw, "footer in A");
+    }
+
+    #[test]
     fn stop_block_ends_at_first_empty_stop_name() {
         let grid = sheet(
             "Smer tam",
@@ -442,7 +492,12 @@ mod tests {
         );
         let mut diags = Vec::new();
 
-        let direction = parse_direction(&grid, DirectionKind::Forward, &[], &mut diags);
+        let direction = parse_direction(
+            &grid,
+            DirectionKind::Forward,
+            &SignVocabulary::default(),
+            &mut diags,
+        );
 
         assert_eq!(direction.stops.len(), 2);
         assert_eq!(
@@ -536,7 +591,12 @@ mod tests {
         );
         let mut diags = Vec::new();
 
-        let direction = parse_direction(&grid, DirectionKind::Forward, &[], &mut diags);
+        let direction = parse_direction(
+            &grid,
+            DirectionKind::Forward,
+            &SignVocabulary::default(),
+            &mut diags,
+        );
 
         let trip1 = &direction.trips[0];
         assert!(
@@ -562,7 +622,12 @@ mod tests {
         let grid = sheet("Smer tam", &[(3, 1, "Other")]);
         let mut diags = Vec::new();
 
-        let direction = parse_direction(&grid, DirectionKind::Forward, &[], &mut diags);
+        let direction = parse_direction(
+            &grid,
+            DirectionKind::Forward,
+            &SignVocabulary::default(),
+            &mut diags,
+        );
 
         assert!(direction.trips.is_empty());
         assert!(

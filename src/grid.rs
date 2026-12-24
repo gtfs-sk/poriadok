@@ -3,7 +3,7 @@ use std::io::Cursor;
 
 use calamine::{DataRef, Reader, Xlsx};
 
-use crate::diagnostic::{Diagnostic, ParseError, Severity};
+use crate::diagnostic::{Diagnostic, ParseError, Severity, codes};
 use crate::sheets::classify;
 
 const MAX_ROW: u32 = 10_000;
@@ -130,7 +130,7 @@ impl SheetGrid {
             diags.push(
                 Diagnostic::new(
                     Severity::Warning,
-                    "cell.unexpected_type",
+                    codes::CELL_UNEXPECTED_TYPE,
                     format!("expected text cell, got {:?}; using raw text", cell.kind),
                 )
                 .at_sheet(&self.name)

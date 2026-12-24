@@ -45,18 +45,34 @@ impl Date {
 
     /// Parse Slovak `d.m.yy` or `d.m.yyyy` dates.
     ///
-    /// Two-digit years resolve to `2000 + yy`.
+    /// Day and month are 1–2 ASCII digits; the year is 2 ASCII digits
+    /// (resolved to `2000 + yy`) or 4 ASCII digits (1000–9999).
     pub fn parse_sk(input: &str) -> Option<Self> {
         let parts: Vec<&str> = input.trim().split('.').collect();
         if parts.len() != 3 {
             return None;
         }
-        let day: u8 = parts[0].trim().parse().ok()?;
-        let month: u8 = parts[1].trim().parse().ok()?;
-        let year_part = parts[2].trim();
+        let day_part = parts[0];
+        let month_part = parts[1];
+        let year_part = parts[2];
+        if !is_ascii_digits(day_part, 1, 2)
+            || !is_ascii_digits(month_part, 1, 2)
+            || !(year_part.len() == 2 || year_part.len() == 4)
+            || !year_part.bytes().all(|byte| byte.is_ascii_digit())
+        {
+            return None;
+        }
+        let day: u8 = day_part.parse().ok()?;
+        let month: u8 = month_part.parse().ok()?;
         let year: u16 = match year_part.len() {
             2 => 2000 + year_part.parse::<u16>().ok()?,
-            4 => year_part.parse().ok()?,
+            4 => {
+                let year: u16 = year_part.parse().ok()?;
+                if year < 1000 {
+                    return None;
+                }
+                year
+            }
             _ => return None,
         };
         Self::from_ymd(year, month, day)
@@ -72,6 +88,10 @@ impl Date {
         }
         Self::from_ymd(year, month, day)
     }
+}
+
+fn is_ascii_digits(text: &str, min_len: usize, max_len: usize) -> bool {
+    (min_len..=max_len).contains(&text.len()) && text.bytes().all(|byte| byte.is_ascii_digit())
 }
 
 fn days_in_month(year: u16, month: u8) -> u8 {

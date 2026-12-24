@@ -3,7 +3,7 @@ pub(crate) mod direction;
 pub(crate) mod header;
 pub(crate) mod signs;
 
-use crate::diagnostic::{Diagnostic, ParseError, Severity};
+use crate::diagnostic::{Diagnostic, ParseError, Severity, codes};
 use crate::grid::{Grid, SheetGrid, col_name};
 use crate::model::{DirectionKind, NoteLine, Timetable};
 use crate::sheets::{SHEET_FORWARD, SHEET_RETURN, SHEET_SIGNS, SheetRole, classify};
@@ -33,7 +33,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
                 diagnostics.push(
                     Diagnostic::new(
                         Severity::Info,
-                        "sheet.noncanonical",
+                        codes::SHEET_NONCANONICAL,
                         format!(
                             "sheet name {:?} matched after trimming/case folding",
                             sheet.name
@@ -51,7 +51,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
             diagnostics.push(
                 Diagnostic::new(
                     Severity::Info,
-                    "sheet.unrecognized",
+                    codes::SHEET_UNRECOGNIZED,
                     format!("unrecognized sheet {:?}", sheet.name),
                 )
                 .at_sheet(&sheet.name),
@@ -69,7 +69,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
         diagnostics.push(
             Diagnostic::new(
                 Severity::Warning,
-                "sheet.missing",
+                codes::SHEET_MISSING,
                 format!("missing direction sheet {SHEET_FORWARD:?}"),
             )
             .at_sheet(SHEET_FORWARD),
@@ -79,7 +79,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
         diagnostics.push(
             Diagnostic::new(
                 Severity::Warning,
-                "sheet.missing",
+                codes::SHEET_MISSING,
                 format!("missing direction sheet {SHEET_RETURN:?}"),
             )
             .at_sheet(SHEET_RETURN),
@@ -90,7 +90,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
         diagnostics.push(
             Diagnostic::new(
                 Severity::Warning,
-                "sheet.missing",
+                codes::SHEET_MISSING,
                 format!("missing signs sheet {SHEET_SIGNS:?}"),
             )
             .at_sheet(SHEET_SIGNS),
@@ -112,7 +112,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
         .unwrap_or_default();
     let notes =
         pick_sheet(&classified, SheetRole::Notes).map(|sheet| parse_notes(sheet, &mut diagnostics));
-    let vocabulary = signs::sign_vocabulary(&signs);
+    let vocabulary = signs::SignVocabulary::from_signs(&signs);
 
     let mut directions = Vec::new();
     for (sheet, kind) in [
@@ -171,7 +171,7 @@ fn compare_headers(primary: &SheetGrid, other: &SheetGrid, diagnostics: &mut Vec
             diagnostics.push(
                 Diagnostic::new(
                     Severity::Warning,
-                    "header.mismatch",
+                    codes::HEADER_MISMATCH,
                     format!(
                         "header {label} differs from primary sheet: {:?} vs {:?}",
                         left, right

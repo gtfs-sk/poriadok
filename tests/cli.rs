@@ -8,8 +8,6 @@ const BIN: &str = env!("CARGO_BIN_EXE_poriadok-cis");
 
 fn fixture(name: &str) -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("..")
-        .join("poriadok-cis")
         .join("tests")
         .join("fixtures")
         .join(name)

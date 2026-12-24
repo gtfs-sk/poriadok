@@ -1,9 +1,10 @@
-use crate::diagnostic::{Diagnostic, Severity};
+use super::signs::SignVocabulary;
+use crate::diagnostic::{Diagnostic, Severity, codes};
 use crate::model::{ClockTime, TimeCell, TimeValue};
 
 pub(crate) fn parse_time_cell(
     raw: &str,
-    vocabulary: &[String],
+    vocabulary: &SignVocabulary,
     diags: &mut Vec<Diagnostic>,
     sheet: &str,
     address: &str,
@@ -12,15 +13,13 @@ pub(crate) fn parse_time_cell(
     let (prefix, last) = split_last_token(trimmed);
 
     if !looks_like_clock(last) && last != "|" && last != "~" {
-        diags.push(
-            Diagnostic::new(
-                Severity::Warning,
-                "time.unparsed",
-                format!("trip cell value is not a time, '|' or '~': {trimmed:?}"),
-            )
-            .at_sheet(sheet)
-            .at_cell(address),
-        );
+        diags.push(cell_diagnostic(
+            Severity::Warning,
+            codes::TIME_UNPARSED,
+            format!("trip cell value is not a time, '|' or '~': {trimmed:?}"),
+            sheet,
+            address,
+        ));
         return TimeCell {
             raw: raw.to_owned(),
             signs: Vec::new(),
@@ -37,15 +36,13 @@ pub(crate) fn parse_time_cell(
         match ClockTime::parse(last) {
             Some(time) => TimeValue::Time(time),
             None => {
-                diags.push(
-                    Diagnostic::new(
-                        Severity::Error,
-                        "time.invalid_clock",
-                        format!("invalid clock time: {last:?}"),
-                    )
-                    .at_sheet(sheet)
-                    .at_cell(address),
-                );
+                diags.push(cell_diagnostic(
+                    Severity::Error,
+                    codes::TIME_INVALID_CLOCK,
+                    format!("invalid clock time: {last:?}"),
+                    sheet,
+                    address,
+                ));
                 TimeValue::Unparsed(last.to_owned())
             }
         }
@@ -60,27 +57,46 @@ pub(crate) fn parse_time_cell(
 
 pub(crate) fn parse_row4_signs(
     raw: &str,
-    vocabulary: &[String],
+    vocabulary: &SignVocabulary,
     diags: &mut Vec<Diagnostic>,
     sheet: &str,
     address: &str,
 ) -> Vec<String> {
     raw.split_whitespace()
         .map(|token| {
-            if !vocabulary.iter().any(|key| key == token) {
-                diags.push(
-                    Diagnostic::new(
-                        Severity::Warning,
-                        "trip.sign_unknown",
-                        format!("unknown trip sign token: {token:?}"),
-                    )
-                    .at_sheet(sheet)
-                    .at_cell(address),
-                );
+            if !vocabulary.contains(token) {
+                diags.push(cell_diagnostic(
+                    Severity::Warning,
+                    codes::TRIP_SIGN_UNKNOWN,
+                    format!("unknown trip sign token: {token:?}"),
+                    sheet,
+                    address,
+                ));
             }
             token.to_owned()
         })
         .collect()
+}
+
+fn cell_diagnostic(
+    severity: Severity,
+    code: &str,
+    message: String,
+    sheet: &str,
+    address: &str,
+) -> Diagnostic {
+    let mut diagnostic = Diagnostic::new(severity, code, message)
+        .at_sheet(sheet)
+        .at_cell(address);
+    if let Ok(row) = address
+        .chars()
+        .skip_while(|ch| !ch.is_ascii_digit())
+        .collect::<String>()
+        .parse::<u32>()
+    {
+        diagnostic = diagnostic.at_row(row);
+    }
+    diagnostic
 }
 
 fn split_last_token(trimmed: &str) -> (&str, &str) {
@@ -111,13 +127,12 @@ fn looks_like_clock(text: &str) -> bool {
 
 fn tokenize_signs(
     prefix: &str,
-    vocabulary: &[String],
+    vocabulary: &SignVocabulary,
     diags: &mut Vec<Diagnostic>,
     sheet: &str,
     address: &str,
 ) -> Vec<String> {
-    let mut keys: Vec<&String> = vocabulary.iter().filter(|key| !key.is_empty()).collect();
-    keys.sort_by(|a, b| b.len().cmp(&a.len()).then_with(|| a.cmp(b)));
+    let keys = vocabulary.keys();
 
     let mut signs = Vec::new();
     let mut pos = 0;
@@ -149,15 +164,13 @@ fn tokenize_signs(
         }
         let chunk = &prefix[start..end];
         signs.push(chunk.to_owned());
-        diags.push(
-            Diagnostic::new(
-                Severity::Warning,
-                "time.sign_unknown",
-                format!("unknown inline sign chunk: {chunk:?}"),
-            )
-            .at_sheet(sheet)
-            .at_cell(address),
-        );
+        diags.push(cell_diagnostic(
+            Severity::Warning,
+            codes::TIME_SIGN_UNKNOWN,
+            format!("unknown inline sign chunk: {chunk:?}"),
+            sheet,
+            address,
+        ));
         pos = end;
     }
     signs
@@ -168,15 +181,22 @@ mod tests {
     use super::{parse_row4_signs, parse_time_cell};
     use crate::diagnostic::Severity;
     use crate::model::{ClockTime, TimeValue};
+    use crate::parse::signs::SignVocabulary;
 
-    fn vocab(keys: &[&str]) -> Vec<String> {
-        keys.iter().map(|key| (*key).to_owned()).collect()
+    fn vocab(keys: &[&str]) -> SignVocabulary {
+        SignVocabulary::from_keys(keys.iter().map(|key| (*key).to_owned()))
     }
 
     #[test]
     fn parses_plain_clock_times() {
         let mut diags = Vec::new();
-        let cell = parse_time_cell("17:35", &[], &mut diags, "Smer tam", "D5");
+        let cell = parse_time_cell(
+            "17:35",
+            &SignVocabulary::default(),
+            &mut diags,
+            "Smer tam",
+            "D5",
+        );
         assert_eq!(cell.raw, "17:35");
         assert!(cell.signs.is_empty());
         assert_eq!(
@@ -232,11 +252,11 @@ mod tests {
         assert_eq!(cell.signs, vec!["M"]);
         assert_eq!(cell.value, TimeValue::Rerouted);
 
-        let cell = parse_time_cell("|", &[], &mut diags, "S", "D5");
+        let cell = parse_time_cell("|", &SignVocabulary::default(), &mut diags, "S", "D5");
         assert!(cell.signs.is_empty());
         assert_eq!(cell.value, TimeValue::PassedThrough);
 
-        let cell = parse_time_cell("~", &[], &mut diags, "S", "D5");
+        let cell = parse_time_cell("~", &SignVocabulary::default(), &mut diags, "S", "D5");
         assert_eq!(cell.value, TimeValue::Rerouted);
         assert!(diags.is_empty());
     }
@@ -269,7 +289,7 @@ mod tests {
     #[test]
     fn accepts_hours_over_24() {
         let mut diags = Vec::new();
-        let cell = parse_time_cell("24:00", &[], &mut diags, "S", "D5");
+        let cell = parse_time_cell("24:00", &SignVocabulary::default(), &mut diags, "S", "D5");
         assert_eq!(
             cell.value,
             TimeValue::Time(ClockTime {
@@ -282,18 +302,25 @@ mod tests {
     #[test]
     fn invalid_minute_is_an_unparsed_clock_time_error() {
         let mut diags = Vec::new();
-        let cell = parse_time_cell("25:99", &[], &mut diags, "S", "D5");
+        let cell = parse_time_cell("25:99", &SignVocabulary::default(), &mut diags, "S", "D5");
         assert_eq!(cell.value, TimeValue::Unparsed("25:99".to_owned()));
         assert_eq!(diags.len(), 1);
         assert_eq!(diags[0].code, "time.invalid_clock");
         assert_eq!(diags[0].severity, Severity::Error);
         assert_eq!(diags[0].cell.as_deref(), Some("D5"));
+        assert_eq!(diags[0].row, Some(5));
     }
 
     #[test]
     fn unknown_sign_chunk_is_kept_and_warned_while_time_still_parses() {
         let mut diags = Vec::new();
-        let cell = parse_time_cell("foo 12:00", &[], &mut diags, "S", "D5");
+        let cell = parse_time_cell(
+            "foo 12:00",
+            &SignVocabulary::default(),
+            &mut diags,
+            "S",
+            "D5",
+        );
         assert_eq!(cell.signs, vec!["foo"]);
         assert_eq!(
             cell.value,
@@ -305,6 +332,7 @@ mod tests {
         assert_eq!(diags.len(), 1);
         assert_eq!(diags[0].code, "time.sign_unknown");
         assert_eq!(diags[0].severity, Severity::Warning);
+        assert_eq!(diags[0].row, Some(5));
 
         let mut diags = Vec::new();
         let cell = parse_time_cell("T( 14:20", &vocab(&["T"]), &mut diags, "S", "D5");

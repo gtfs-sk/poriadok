@@ -1,8 +1,39 @@
+use std::collections::HashSet;
+
 use crate::diagnostic::Diagnostic;
 use crate::grid::SheetGrid;
 use crate::model::{
     Date, DateEffect, DateModifier, DateSpec, RuleClause, SignDefinition, SignRule, Weekday,
 };
+
+/// Precomputed sign-key vocabulary for greedy longest-match tokenisation.
+#[derive(Debug, Clone, Default)]
+pub(crate) struct SignVocabulary {
+    keys: Vec<String>,
+    lookup: HashSet<String>,
+}
+
+impl SignVocabulary {
+    pub(crate) fn from_signs(signs: &[SignDefinition]) -> Self {
+        Self::from_keys(signs.iter().map(|sign| sign.key.clone()))
+    }
+
+    pub(crate) fn from_keys<I: IntoIterator<Item = String>>(keys: I) -> Self {
+        let mut keys: Vec<String> = keys.into_iter().filter(|key| !key.is_empty()).collect();
+        keys.sort_by(|a, b| b.len().cmp(&a.len()).then_with(|| a.cmp(b)));
+        keys.dedup();
+        let lookup = keys.iter().cloned().collect();
+        Self { keys, lookup }
+    }
+
+    pub(crate) fn keys(&self) -> &[String] {
+        &self.keys
+    }
+
+    pub(crate) fn contains(&self, token: &str) -> bool {
+        self.lookup.contains(token)
+    }
+}
 
 pub(crate) fn parse_signs(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec<SignDefinition> {
     let mut signs = Vec::new();
@@ -31,22 +62,6 @@ pub(crate) fn parse_signs(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec
         });
     }
     signs
-}
-
-pub(crate) fn sign_vocabulary(signs: &[SignDefinition]) -> Vec<String> {
-    let mut keys: Vec<String> = signs
-        .iter()
-        .map(|sign| sign.key.clone())
-        .filter(|key| !key.is_empty())
-        .collect();
-    keys.sort_by(|a, b| {
-        b.chars()
-            .count()
-            .cmp(&a.chars().count())
-            .then_with(|| a.cmp(b))
-    });
-    keys.dedup();
-    keys
 }
 
 pub(crate) fn parse_sign_rule(text: &str) -> Option<SignRule> {
@@ -205,7 +220,7 @@ fn weekday_from(token: &str) -> Option<Weekday> {
 mod tests {
     use std::collections::BTreeMap;
 
-    use super::{parse_sign_rule, parse_signs, sign_vocabulary};
+    use super::{SignVocabulary, parse_sign_rule, parse_signs};
     use crate::grid::{Cell, CellKind, SheetGrid};
     use crate::model::{Date, DateEffect, DateModifier, DateSpec, RuleClause, SignRule, Weekday};
 
@@ -412,15 +427,10 @@ mod tests {
         ]);
         let mut diags = Vec::new();
         let signs = parse_signs(&grid, &mut diags);
+        let vocabulary = SignVocabulary::from_signs(&signs);
 
-        assert_eq!(
-            sign_vocabulary(&signs),
-            vec![
-                "10".to_owned(),
-                "AB".to_owned(),
-                "(".to_owned(),
-                "A".to_owned()
-            ]
-        );
+        assert_eq!(vocabulary.keys(), ["10", "AB", "(", "A"]);
+        assert!(vocabulary.contains("AB"));
+        assert!(!vocabulary.contains("missing"));
     }
 }

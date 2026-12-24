@@ -62,6 +62,18 @@ fn real_fixtures_parse_without_errors_and_match_golden_json() {
 }
 
 #[test]
+fn golden_fixtures_round_trip_through_serde() {
+    let fixtures_dir = tests_dir().join("fixtures");
+    for fixture in FIXTURES {
+        let bytes = fs::read(fixtures_dir.join(fixture)).unwrap();
+        let timetable = parse(&bytes).unwrap();
+        let json = serde_json::to_string(&timetable).unwrap();
+        let round_tripped: poriadok_cis::model::Timetable = serde_json::from_str(&json).unwrap();
+        assert_eq!(round_tripped, timetable, "serde round-trip for {fixture}");
+    }
+}
+
+#[test]
 fn fixture_invariants_cover_the_hard_case_shapes() {
     let fixtures_dir = tests_dir().join("fixtures");
 

@@ -1,6 +1,28 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
+/// Stable dotted diagnostic codes emitted by the parser.
+pub mod codes {
+    pub const SHEET_MISSING: &str = "sheet.missing";
+    pub const SHEET_UNRECOGNIZED: &str = "sheet.unrecognized";
+    pub const SHEET_NONCANONICAL: &str = "sheet.noncanonical";
+    pub const HEADER_LINE_TITLE: &str = "header.line_title";
+    pub const HEADER_ROUTE_NAME: &str = "header.route_name";
+    pub const HEADER_VALIDITY: &str = "header.validity";
+    pub const DATE_INVALID: &str = "date.invalid";
+    pub const HEADER_MISMATCH: &str = "header.mismatch";
+    pub const LAYOUT_NO_TRIPS: &str = "layout.no_trips";
+    pub const LAYOUT_STOP_HEADER: &str = "layout.stop_header";
+    pub const TRIP_DUPLICATE_NUMBER: &str = "trip.duplicate_number";
+    pub const STOP_MISSING_NAME: &str = "stop.missing_name";
+    pub const STOP_NOTE_UNKNOWN: &str = "stop.note_unknown";
+    pub const CELL_UNEXPECTED_TYPE: &str = "cell.unexpected_type";
+    pub const TIME_UNPARSED: &str = "time.unparsed";
+    pub const TIME_INVALID_CLOCK: &str = "time.invalid_clock";
+    pub const TIME_SIGN_UNKNOWN: &str = "time.sign_unknown";
+    pub const TRIP_SIGN_UNKNOWN: &str = "trip.sign_unknown";
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Severity {

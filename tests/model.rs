@@ -45,6 +45,30 @@ fn rejects_invalid_calendar_dates() {
 }
 
 #[test]
+fn rejects_malformed_date_components() {
+    for bad in [
+        "+1.+2.2026",
+        "1.1.+2",
+        "0001.01.2026",
+        "1.1.0026",
+        "1.1.202",
+        "1.1.20260",
+        " 1 .1.2026",
+        "1.1.2026.1",
+    ] {
+        assert_eq!(Date::parse_sk(bad), None, "expected {bad:?} to be rejected");
+    }
+    assert_eq!(
+        Date::parse_sk("01.05.2026"),
+        Some(Date {
+            year: 2026,
+            month: 5,
+            day: 1
+        })
+    );
+}
+
+#[test]
 fn formats_dates_as_iso_8601() {
     let date = Date {
         year: 2026,
