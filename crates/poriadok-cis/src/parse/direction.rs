@@ -88,10 +88,7 @@ pub(crate) fn parse_direction(
     let mut stops = Vec::new();
     let mut stop_rows = Vec::new();
     let mut row = 5u32;
-    loop {
-        let Some(b_cell) = sheet.cell(row, 2) else {
-            break;
-        };
+    while let Some(b_cell) = sheet.cell(row, 2) {
         if b_cell.raw.trim().is_empty() {
             break;
         }
