@@ -1,10 +1,11 @@
 pub(crate) mod cell;
+pub(crate) mod direction;
 pub(crate) mod header;
 pub(crate) mod signs;
 
 use crate::diagnostic::{Diagnostic, ParseError, Severity};
 use crate::grid::{Grid, SheetGrid};
-use crate::model::{Direction, DirectionKind, Timetable};
+use crate::model::{DirectionKind, Timetable};
 
 const SHEET_FORWARD: &str = "Smer tam";
 const SHEET_RETURN: &str = "Smer späť";
@@ -110,11 +111,17 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     let signs = pick_sheet(&classified, SheetRole::Signs)
         .map(|sheet| signs::parse_signs(sheet, &mut diagnostics))
         .unwrap_or_default();
+    let vocabulary = signs::sign_vocabulary(&signs);
 
     let mut directions = Vec::new();
     for (sheet, kind) in [(forward, DirectionKind::Forward), (return_sheet, DirectionKind::Return)] {
         if let Some(sheet) = sheet {
-            directions.push(empty_direction(sheet, kind));
+            directions.push(direction::parse_direction(
+                sheet,
+                kind,
+                &vocabulary,
+                &mut diagnostics,
+            ));
         }
     }
 
@@ -191,19 +198,3 @@ fn compare_headers(
     }
 }
 
-fn empty_direction(sheet: &SheetGrid, kind: DirectionKind) -> Direction {
-    let subtitle = sheet
-        .raw_text(2, 3)
-        .map(str::trim)
-        .filter(|text| !text.is_empty())
-        .map(str::to_owned);
-    Direction {
-        sheet_name: sheet.name.clone(),
-        kind,
-        subtitle,
-        stops: Vec::new(),
-        trips: Vec::new(),
-        aux_columns: Vec::new(),
-        trailing: Vec::new(),
-    }
-}

@@ -1,7 +1,6 @@
 use crate::diagnostic::{Diagnostic, Severity};
 use crate::model::{ClockTime, TimeCell, TimeValue};
 
-#[allow(dead_code)]
 pub(crate) fn parse_time_cell(
     raw: &str,
     vocabulary: &[String],
@@ -59,7 +58,6 @@ pub(crate) fn parse_time_cell(
     }
 }
 
-#[allow(dead_code)]
 pub(crate) fn parse_row4_signs(
     raw: &str,
     vocabulary: &[String],

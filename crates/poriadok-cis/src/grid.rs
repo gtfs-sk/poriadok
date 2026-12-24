@@ -90,6 +90,10 @@ impl SheetGrid {
         self.cells.keys().map(|(row, _)| *row).max().unwrap_or(0)
     }
 
+    pub(crate) fn max_col(&self) -> u32 {
+        self.cells.keys().map(|(_, col)| *col).max().unwrap_or(0)
+    }
+
     pub(crate) fn text(
         &self,
         row: u32,
@@ -123,7 +127,6 @@ pub(crate) fn col_name(mut col: u32) -> String {
     letters.iter().rev().collect()
 }
 
-#[allow(dead_code)]
 pub(crate) fn col_index(letters: &str) -> u32 {
     let mut col = 0u32;
     for byte in letters.bytes() {

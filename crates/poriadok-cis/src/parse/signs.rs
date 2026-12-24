@@ -48,7 +48,6 @@ pub(crate) fn parse_signs(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec
     signs
 }
 
-#[allow(dead_code)]
 pub(crate) fn sign_vocabulary(signs: &[SignDefinition]) -> Vec<String> {
     let mut keys: Vec<String> = signs
         .iter()
