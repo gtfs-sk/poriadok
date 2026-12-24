@@ -1,4 +1,5 @@
 pub(crate) mod header;
+pub(crate) mod signs;
 
 use crate::diagnostic::{Diagnostic, ParseError, Severity};
 use crate::grid::{Grid, SheetGrid};
@@ -105,6 +106,10 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
         compare_headers(primary, other, &mut diagnostics);
     }
 
+    let signs = pick_sheet(&classified, SheetRole::Signs)
+        .map(|sheet| signs::parse_signs(sheet, &mut diagnostics))
+        .unwrap_or_default();
+
     let mut directions = Vec::new();
     for (sheet, kind) in [(forward, DirectionKind::Forward), (return_sheet, DirectionKind::Return)] {
         if let Some(sheet) = sheet {
@@ -115,7 +120,7 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     Ok(Timetable {
         line,
         directions,
-        signs: Vec::new(),
+        signs,
         notes: None,
         diagnostics,
     })

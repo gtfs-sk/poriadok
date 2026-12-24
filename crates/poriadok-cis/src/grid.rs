@@ -86,6 +86,10 @@ impl SheetGrid {
         self.cell(row, col).map(|cell| cell.raw.as_str())
     }
 
+    pub(crate) fn max_row(&self) -> u32 {
+        self.cells.keys().map(|(row, _)| *row).max().unwrap_or(0)
+    }
+
     pub(crate) fn text(
         &self,
         row: u32,
