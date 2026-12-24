@@ -34,11 +34,14 @@ fn rejects_invalid_calendar_dates() {
     assert_eq!(Date::parse_sk("31.4.2026"), None);
     assert_eq!(Date::parse_sk("0.1.2026"), None);
     assert_eq!(Date::parse_sk("not a date"), None);
-    assert_eq!(Date::parse_sk("29.2.2024"), Some(Date {
-        year: 2024,
-        month: 2,
-        day: 29
-    }));
+    assert_eq!(
+        Date::parse_sk("29.2.2024"),
+        Some(Date {
+            year: 2024,
+            month: 2,
+            day: 29
+        })
+    );
 }
 
 #[test]

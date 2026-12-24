@@ -1,6 +1,4 @@
-use std::collections::HashSet;
-
-use crate::diagnostic::{Diagnostic, Severity};
+use crate::diagnostic::Diagnostic;
 use crate::grid::SheetGrid;
 use crate::model::{
     Date, DateEffect, DateModifier, DateSpec, RuleClause, SignDefinition, SignRule, Weekday,
@@ -8,7 +6,6 @@ use crate::model::{
 
 pub(crate) fn parse_signs(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec<SignDefinition> {
     let mut signs = Vec::new();
-    let mut seen_keys = HashSet::new();
     let max_row = sheet.max_row();
     if max_row < 4 {
         return signs;
@@ -25,18 +22,6 @@ pub(crate) fn parse_signs(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec
             .text(row, 2, diags)
             .map(|text| text.trim().to_owned())
             .unwrap_or_default();
-        if !seen_keys.insert(key.to_owned()) {
-            diags.push(
-                Diagnostic::new(
-                    Severity::Warning,
-                    "sign.duplicate_key",
-                    format!("duplicate sign key {key:?}; first definition wins for tokenisation"),
-                )
-                .at_sheet(&sheet.name)
-                .at_cell(&format!("A{row}"))
-                .at_row(row),
-            );
-        }
         let rule = parse_sign_rule(&description);
         signs.push(SignDefinition {
             row,
@@ -221,11 +206,8 @@ mod tests {
     use std::collections::BTreeMap;
 
     use super::{parse_sign_rule, parse_signs, sign_vocabulary};
-    use crate::diagnostic::Severity;
     use crate::grid::{Cell, CellKind, SheetGrid};
-    use crate::model::{
-        Date, DateEffect, DateModifier, DateSpec, RuleClause, SignRule, Weekday,
-    };
+    use crate::model::{Date, DateEffect, DateModifier, DateSpec, RuleClause, SignRule, Weekday};
 
     fn date(year: u16, month: u8, day: u8) -> Date {
         Date { year, month, day }
@@ -391,7 +373,7 @@ mod tests {
     }
 
     #[test]
-    fn parses_sign_rows_and_warns_on_duplicates() {
+    fn parses_sign_rows_and_keeps_duplicate_keys_silently() {
         let grid = sheet(&[
             (3, 1, "title"),
             (4, 1, "1"),
@@ -413,9 +395,7 @@ mod tests {
         assert_eq!(signs[1].description, "možný prestup na vlak");
         assert_eq!(signs[2].key, "1");
         assert_eq!(signs[2].description, "ide v utorok");
-        assert_eq!(diags.len(), 1);
-        assert_eq!(diags[0].code, "sign.duplicate_key");
-        assert_eq!(diags[0].severity, Severity::Warning);
+        assert!(diags.is_empty());
     }
 
     #[test]

@@ -59,23 +59,27 @@ fn assembles_full_timetable_in_documented_order() {
         ),
         (
             "Poznámky",
-            &[
-                ("A3", "Poznámky:"),
-                ("A4", "Note one"),
-                ("B5", "Note two"),
-            ],
+            &[("A3", "Poznámky:"), ("A4", "Note one"), ("B5", "Note two")],
         ),
     ]);
 
     let timetable = parse(&bytes).unwrap();
 
-    assert!(!timetable.diagnostics.iter().any(|d| d.severity == poriadok_cis::diagnostic::Severity::Error));
+    assert!(
+        !timetable
+            .diagnostics
+            .iter()
+            .any(|d| d.severity == poriadok_cis::diagnostic::Severity::Error)
+    );
     assert_eq!(timetable.directions.len(), 2);
     assert_eq!(timetable.directions[0].sheet_name, "Smer tam");
     assert_eq!(timetable.directions[0].kind, DirectionKind::Forward);
     assert_eq!(timetable.directions[1].sheet_name, "Smer späť");
     assert_eq!(timetable.directions[1].kind, DirectionKind::Return);
-    assert_eq!(timetable.directions[1].subtitle.as_deref(), Some("opačný smer"));
+    assert_eq!(
+        timetable.directions[1].subtitle.as_deref(),
+        Some("opačný smer")
+    );
 
     let forward = &timetable.directions[0];
     assert_eq!(forward.stops.len(), 1);

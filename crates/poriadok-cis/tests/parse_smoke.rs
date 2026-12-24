@@ -71,10 +71,7 @@ fn parses_line_number_variant_suffix() {
 fn reports_missing_or_invalid_header_fields_without_failing() {
     let bytes = workbook(&[(
         "Smer tam",
-        &[
-            ("A1", "Nonsense"),
-            ("A2", "Platí od 31.2.2026 do 1.1.2027"),
-        ],
+        &[("A1", "Nonsense"), ("A2", "Platí od 31.2.2026 do 1.1.2027")],
     )]);
 
     let timetable = parse(&bytes).unwrap();
@@ -184,10 +181,7 @@ fn differing_return_header_emits_warning_and_primary_wins() {
 
 #[test]
 fn unknown_sheet_is_reported_as_info() {
-    let bytes = workbook(&[
-        ("Smer tam", &standard_cells()),
-        ("Extra", &[]),
-    ]);
+    let bytes = workbook(&[("Smer tam", &standard_cells()), ("Extra", &[])]);
 
     let timetable = parse(&bytes).unwrap();
 

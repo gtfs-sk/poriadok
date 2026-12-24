@@ -38,7 +38,10 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
                     Diagnostic::new(
                         Severity::Info,
                         "sheet.noncanonical",
-                        format!("sheet name {:?} matched after trimming/case folding", sheet.name),
+                        format!(
+                            "sheet name {:?} matched after trimming/case folding",
+                            sheet.name
+                        ),
                     )
                     .at_sheet(&sheet.name),
                 );
@@ -111,12 +114,15 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     let signs = pick_sheet(&classified, SheetRole::Signs)
         .map(|sheet| signs::parse_signs(sheet, &mut diagnostics))
         .unwrap_or_default();
-    let notes = pick_sheet(&classified, SheetRole::Notes)
-        .map(|sheet| parse_notes(sheet, &mut diagnostics));
+    let notes =
+        pick_sheet(&classified, SheetRole::Notes).map(|sheet| parse_notes(sheet, &mut diagnostics));
     let vocabulary = signs::sign_vocabulary(&signs);
 
     let mut directions = Vec::new();
-    for (sheet, kind) in [(forward, DirectionKind::Forward), (return_sheet, DirectionKind::Return)] {
+    for (sheet, kind) in [
+        (forward, DirectionKind::Forward),
+        (return_sheet, DirectionKind::Return),
+    ] {
         if let Some(sheet) = sheet {
             directions.push(direction::parse_direction(
                 sheet,
@@ -179,10 +185,7 @@ fn classify(name: &str) -> Option<(SheetRole, bool)> {
     Some((role, false))
 }
 
-fn pick_sheet<'a>(
-    classified: &'a [ClassifiedSheet<'a>],
-    role: SheetRole,
-) -> Option<&'a SheetGrid> {
+fn pick_sheet<'a>(classified: &'a [ClassifiedSheet<'a>], role: SheetRole) -> Option<&'a SheetGrid> {
     classified
         .iter()
         .find(|item| item.role == role && item.canonical)
@@ -190,11 +193,7 @@ fn pick_sheet<'a>(
         .map(|item| item.sheet)
 }
 
-fn compare_headers(
-    primary: &SheetGrid,
-    other: &SheetGrid,
-    diagnostics: &mut Vec<Diagnostic>,
-) {
+fn compare_headers(primary: &SheetGrid, other: &SheetGrid, diagnostics: &mut Vec<Diagnostic>) {
     for (label, row, col) in [("A1", 1, 1), ("C1", 1, 3), ("A2", 2, 1)] {
         let left = primary.raw_text(row, col).map(str::trim).unwrap_or("");
         let right = other.raw_text(row, col).map(str::trim).unwrap_or("");
@@ -215,4 +214,3 @@ fn compare_headers(
         }
     }
 }
-

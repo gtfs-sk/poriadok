@@ -94,12 +94,7 @@ impl SheetGrid {
         self.cells.keys().map(|(_, col)| *col).max().unwrap_or(0)
     }
 
-    pub(crate) fn text(
-        &self,
-        row: u32,
-        col: u32,
-        diags: &mut Vec<Diagnostic>,
-    ) -> Option<String> {
+    pub(crate) fn text(&self, row: u32, col: u32, diags: &mut Vec<Diagnostic>) -> Option<String> {
         let cell = self.cell(row, col)?;
         if cell.kind != CellKind::Text {
             diags.push(

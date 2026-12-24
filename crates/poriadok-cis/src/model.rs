@@ -125,7 +125,8 @@ impl ClockTime {
         if hour.is_empty() || hour.len() > 2 || minute.len() != 2 {
             return None;
         }
-        if !hour.bytes().all(|b| b.is_ascii_digit()) || !minute.bytes().all(|b| b.is_ascii_digit()) {
+        if !hour.bytes().all(|b| b.is_ascii_digit()) || !minute.bytes().all(|b| b.is_ascii_digit())
+        {
             return None;
         }
         let hour: u8 = hour.parse().ok()?;
@@ -152,8 +153,7 @@ impl Serialize for ClockTime {
 impl<'de> Deserialize<'de> for ClockTime {
     fn deserialize<D: Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
         let text = String::deserialize(deserializer)?;
-        Self::parse(&text)
-            .ok_or_else(|| D::Error::custom(format!("invalid clock time: {text}")))
+        Self::parse(&text).ok_or_else(|| D::Error::custom(format!("invalid clock time: {text}")))
     }
 }
 
