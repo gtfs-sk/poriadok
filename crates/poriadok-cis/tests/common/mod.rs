@@ -1,13 +1,54 @@
+#![allow(dead_code)]
+
 use rust_xlsxwriter::Workbook;
 
+#[derive(Clone)]
+pub enum CellInput {
+    Text(String),
+    Number(f64),
+}
+
+impl From<&str> for CellInput {
+    fn from(value: &str) -> Self {
+        Self::Text(value.to_owned())
+    }
+}
+
 pub fn workbook(sheets: &[(&str, &[(&str, &str)])]) -> Vec<u8> {
+    let converted: Vec<(&str, Vec<(&str, CellInput)>)> = sheets
+        .iter()
+        .map(|(name, cells)| {
+            (
+                *name,
+                cells
+                    .iter()
+                    .map(|(addr, value)| (*addr, CellInput::from(*value)))
+                    .collect(),
+            )
+        })
+        .collect();
+    let refs: Vec<(&str, &[(&str, CellInput)])> = converted
+        .iter()
+        .map(|(name, cells)| (*name, cells.as_slice()))
+        .collect();
+    workbook_cells(&refs)
+}
+
+pub fn workbook_cells(sheets: &[(&str, &[(&str, CellInput)])]) -> Vec<u8> {
     let mut workbook = Workbook::new();
     for (name, cells) in sheets {
         let worksheet = workbook.add_worksheet();
         worksheet.set_name(*name).unwrap();
         for (address, value) in *cells {
             let (row, col) = address_to_rc(address);
-            worksheet.write_string(row, col, *value).unwrap();
+            match value {
+                CellInput::Text(text) => {
+                    worksheet.write_string(row, col, text).unwrap();
+                }
+                CellInput::Number(number) => {
+                    worksheet.write_number(row, col, *number).unwrap();
+                }
+            }
         }
     }
     workbook.save_to_buffer().unwrap()

@@ -6,19 +6,7 @@ pub(crate) mod signs;
 use crate::diagnostic::{Diagnostic, ParseError, Severity};
 use crate::grid::{Grid, SheetGrid, col_name};
 use crate::model::{DirectionKind, NoteLine, Timetable};
-
-const SHEET_FORWARD: &str = "Smer tam";
-const SHEET_RETURN: &str = "Smer späť";
-const SHEET_SIGNS: &str = "Vysvetlenie značiek";
-const SHEET_NOTES: &str = "Poznámky";
-
-#[derive(Clone, Copy, PartialEq, Eq)]
-enum SheetRole {
-    Forward,
-    Return,
-    Signs,
-    Notes,
-}
+use crate::sheets::{SHEET_FORWARD, SHEET_RETURN, SHEET_SIGNS, SheetRole, classify};
 
 struct ClassifiedSheet<'a> {
     sheet: &'a SheetGrid,
@@ -158,33 +146,6 @@ fn parse_notes(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec<NoteLine> 
     notes
 }
 
-fn classify(name: &str) -> Option<(SheetRole, bool)> {
-    let trimmed = name.trim();
-    let exact = match trimmed {
-        SHEET_FORWARD => Some(SheetRole::Forward),
-        SHEET_RETURN => Some(SheetRole::Return),
-        SHEET_SIGNS => Some(SheetRole::Signs),
-        SHEET_NOTES => Some(SheetRole::Notes),
-        _ => None,
-    };
-    if let Some(role) = exact {
-        return Some((role, name == trimmed));
-    }
-    let folded = trimmed.to_lowercase();
-    let role = if folded == SHEET_FORWARD.to_lowercase() {
-        SheetRole::Forward
-    } else if folded == SHEET_RETURN.to_lowercase() {
-        SheetRole::Return
-    } else if folded == SHEET_SIGNS.to_lowercase() {
-        SheetRole::Signs
-    } else if folded == SHEET_NOTES.to_lowercase() {
-        SheetRole::Notes
-    } else {
-        return None;
-    };
-    Some((role, false))
-}
-
 fn pick_sheet<'a>(classified: &'a [ClassifiedSheet<'a>], role: SheetRole) -> Option<&'a SheetGrid> {
     classified
         .iter()
@@ -196,7 +157,8 @@ fn pick_sheet<'a>(classified: &'a [ClassifiedSheet<'a>], role: SheetRole) -> Opt
 fn compare_headers(primary: &SheetGrid, other: &SheetGrid, diagnostics: &mut Vec<Diagnostic>) {
     for (label, row, col) in [("A1", 1, 1), ("C1", 1, 3), ("A2", 2, 1)] {
         let left = primary.raw_text(row, col).map(str::trim).unwrap_or("");
-        let right = other.raw_text(row, col).map(str::trim).unwrap_or("");
+        let right_raw = other.text(row, col, diagnostics).unwrap_or_default();
+        let right = right_raw.trim();
         if !left.is_empty() && !right.is_empty() && left != right {
             diagnostics.push(
                 Diagnostic::new(

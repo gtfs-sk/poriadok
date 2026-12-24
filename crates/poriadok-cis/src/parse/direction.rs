@@ -227,10 +227,9 @@ pub(crate) fn parse_direction(
     }
 
     let subtitle = sheet
-        .raw_text(2, 3)
-        .map(str::trim)
-        .filter(|text| !text.is_empty())
-        .map(str::to_owned);
+        .text(2, 3, diags)
+        .map(|text| text.trim().to_owned())
+        .filter(|text| !text.is_empty());
 
     Direction {
         sheet_name: sheet.name.clone(),
