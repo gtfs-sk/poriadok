@@ -4,8 +4,8 @@ pub(crate) mod header;
 pub(crate) mod signs;
 
 use crate::diagnostic::{Diagnostic, ParseError, Severity};
-use crate::grid::{Grid, SheetGrid};
-use crate::model::{DirectionKind, Timetable};
+use crate::grid::{Grid, SheetGrid, col_name};
+use crate::model::{DirectionKind, NoteLine, Timetable};
 
 const SHEET_FORWARD: &str = "Smer tam";
 const SHEET_RETURN: &str = "Smer späť";
@@ -111,6 +111,8 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     let signs = pick_sheet(&classified, SheetRole::Signs)
         .map(|sheet| signs::parse_signs(sheet, &mut diagnostics))
         .unwrap_or_default();
+    let notes = pick_sheet(&classified, SheetRole::Notes)
+        .map(|sheet| parse_notes(sheet, &mut diagnostics));
     let vocabulary = signs::sign_vocabulary(&signs);
 
     let mut directions = Vec::new();
@@ -129,9 +131,25 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
         line,
         directions,
         signs,
-        notes: None,
+        notes,
         diagnostics,
     })
+}
+
+fn parse_notes(sheet: &SheetGrid, diags: &mut Vec<Diagnostic>) -> Vec<NoteLine> {
+    let mut notes = Vec::new();
+    for (&(row, col), _) in sheet.cells.range((4, 0)..) {
+        if let Some(raw) = sheet.text(row, col, diags)
+            && !raw.trim().is_empty()
+        {
+            notes.push(NoteLine {
+                row,
+                column: col_name(col),
+                raw,
+            });
+        }
+    }
+    notes
 }
 
 fn classify(name: &str) -> Option<(SheetRole, bool)> {
