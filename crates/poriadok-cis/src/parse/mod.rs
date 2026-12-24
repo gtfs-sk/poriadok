@@ -1,3 +1,4 @@
+pub(crate) mod cell;
 pub(crate) mod header;
 pub(crate) mod signs;
 
