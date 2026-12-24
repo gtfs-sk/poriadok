@@ -68,9 +68,9 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     if forward.is_none() {
         diagnostics.push(
             Diagnostic::new(
-                Severity::Warning,
+                Severity::Info,
                 codes::SHEET_MISSING,
-                format!("missing direction sheet {SHEET_FORWARD:?}"),
+                format!("missing direction sheet {SHEET_FORWARD:?} (one-way line)"),
             )
             .at_sheet(SHEET_FORWARD),
         );
@@ -78,9 +78,9 @@ pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     if return_sheet.is_none() {
         diagnostics.push(
             Diagnostic::new(
-                Severity::Warning,
+                Severity::Info,
                 codes::SHEET_MISSING,
-                format!("missing direction sheet {SHEET_RETURN:?}"),
+                format!("missing direction sheet {SHEET_RETURN:?} (one-way line)"),
             )
             .at_sheet(SHEET_RETURN),
         );

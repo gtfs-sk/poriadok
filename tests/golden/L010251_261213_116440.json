@@ -1,0 +1,1634 @@
+{
+  "line": {
+    "raw_title": "Linka číslo 251 (010251)",
+    "line_number": "251",
+    "variant": "010251",
+    "route_name": "Bratislava - Stupava - Láb - Malacky",
+    "raw_validity": "Platí od 13.12.2026 do 11.12.2027",
+    "validity": {
+      "from": "2026-12-13",
+      "to": "2027-12-11"
+    }
+  },
+  "directions": [
+    {
+      "sheet_name": "Smer späť",
+      "kind": "return",
+      "subtitle": "opačný smer",
+      "stops": [
+        {
+          "row": 5,
+          "stop_number": "30",
+          "raw_stop": "Malacky,,žel.st.;x",
+          "name": "Malacky,,žel.st.",
+          "signs": [
+            "x"
+          ],
+          "raw_note": "odjazd",
+          "note": "departure"
+        },
+        {
+          "row": 6,
+          "stop_number": "29",
+          "raw_stop": "Malacky,,Záhorácka;x",
+          "name": "Malacky,,Záhorácka",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 7,
+          "stop_number": "28",
+          "raw_stop": "Malacky,,ZŠ Záhorácka;x",
+          "name": "Malacky,,ZŠ Záhorácka",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 8,
+          "stop_number": "27",
+          "raw_stop": "Malacky,,Družstevná;x",
+          "name": "Malacky,,Družstevná",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 9,
+          "stop_number": "26",
+          "raw_stop": "Kostolište,,Kostol;x",
+          "name": "Kostolište,,Kostol",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 10,
+          "stop_number": "25",
+          "raw_stop": "Kostolište,,Križovatka;x",
+          "name": "Kostolište,,Križovatka",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 11,
+          "stop_number": "24",
+          "raw_stop": "Kostolište,,Družstvo;x",
+          "name": "Kostolište,,Družstvo",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 12,
+          "stop_number": "23",
+          "raw_stop": "Jakubov,,Hlavná;x",
+          "name": "Jakubov,,Hlavná",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 13,
+          "stop_number": "22",
+          "raw_stop": "Jakubov,,Jakubovské nám.;x",
+          "name": "Jakubov,,Jakubovské nám.",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 14,
+          "stop_number": "21",
+          "raw_stop": "Jakubov,,Školská;x",
+          "name": "Jakubov,,Školská",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 15,
+          "stop_number": "20",
+          "raw_stop": "Jakubov,,Štrkovisko;x",
+          "name": "Jakubov,,Štrkovisko",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 16,
+          "stop_number": "19",
+          "raw_stop": "Láb,,Námestie;x",
+          "name": "Láb,,Námestie",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 17,
+          "stop_number": "18",
+          "raw_stop": "Zohor,,Ihrisko;x",
+          "name": "Zohor,,Ihrisko",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 18,
+          "stop_number": "17",
+          "raw_stop": "Zohor,,Obecný úrad;x",
+          "name": "Zohor,,Obecný úrad",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 19,
+          "stop_number": "16",
+          "raw_stop": "Zohor,,Rázcestie;x",
+          "name": "Zohor,,Rázcestie",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 20,
+          "stop_number": "15",
+          "raw_stop": "Stupava,,aut.st.;x",
+          "name": "Stupava,,aut.st.",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 21,
+          "stop_number": "14",
+          "raw_stop": "Stupava,,Centrum;x",
+          "name": "Stupava,,Centrum",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 22,
+          "stop_number": "13",
+          "raw_stop": "Stupava,,Škola;x",
+          "name": "Stupava,,Škola",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 23,
+          "stop_number": "12",
+          "raw_stop": "Stupava,,Mást;x",
+          "name": "Stupava,,Mást",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 24,
+          "stop_number": "11",
+          "raw_stop": "Bratislava,,Záhumenská;x",
+          "name": "Bratislava,,Záhumenská",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 25,
+          "stop_number": "10",
+          "raw_stop": "Bratislava,,Krče;x",
+          "name": "Bratislava,,Krče",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 26,
+          "stop_number": "9",
+          "raw_stop": "Bratislava,,Pri krematóriu;x",
+          "name": "Bratislava,,Pri krematóriu",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 27,
+          "stop_number": "8",
+          "raw_stop": "Bratislava,,Hodonínska;x",
+          "name": "Bratislava,,Hodonínska",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 28,
+          "stop_number": "7",
+          "raw_stop": "Bratislava,,Vrančovičova;x",
+          "name": "Bratislava,,Vrančovičova",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 29,
+          "stop_number": "6",
+          "raw_stop": "Bratislava,,Stn.Lamač;x",
+          "name": "Bratislava,,Stn.Lamač",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 30,
+          "stop_number": "5",
+          "raw_stop": "Bratislava,,Patrónka;x",
+          "name": "Bratislava,,Patrónka",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 31,
+          "stop_number": "4",
+          "raw_stop": "Bratislava,,Pod stanicou;x",
+          "name": "Bratislava,,Pod stanicou",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 32,
+          "stop_number": "3",
+          "raw_stop": "Bratislava,,Račianske mýto;x",
+          "name": "Bratislava,,Račianske mýto",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 33,
+          "stop_number": "2",
+          "raw_stop": "Bratislava,,Krížna;x",
+          "name": "Bratislava,,Krížna",
+          "signs": [
+            "x"
+          ],
+          "raw_note": null,
+          "note": null
+        },
+        {
+          "row": 34,
+          "stop_number": "1",
+          "raw_stop": "Bratislava,,Autobusová stanica;x",
+          "name": "Bratislava,,Autobusová stanica",
+          "signs": [
+            "x"
+          ],
+          "raw_note": "príjazd",
+          "note": "arrival"
+        }
+      ],
+      "trips": [
+        {
+          "number": 2,
+          "raw_header": "Spoj 2",
+          "column": "D",
+          "signs": [
+            "X",
+            "BB"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "4:44",
+                "signs": [],
+                "value": {
+                  "time": "04:44"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:47",
+                "signs": [],
+                "value": {
+                  "time": "04:47"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:49",
+                "signs": [],
+                "value": {
+                  "time": "04:49"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:50",
+                "signs": [],
+                "value": {
+                  "time": "04:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:52",
+                "signs": [],
+                "value": {
+                  "time": "04:52"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:53",
+                "signs": [],
+                "value": {
+                  "time": "04:53"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:54",
+                "signs": [],
+                "value": {
+                  "time": "04:54"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "4:59",
+                "signs": [],
+                "value": {
+                  "time": "04:59"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:00",
+                "signs": [],
+                "value": {
+                  "time": "05:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:02",
+                "signs": [],
+                "value": {
+                  "time": "05:02"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:04",
+                "signs": [],
+                "value": {
+                  "time": "05:04"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:11",
+                "signs": [],
+                "value": {
+                  "time": "05:11"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:18",
+                "signs": [],
+                "value": {
+                  "time": "05:18"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:21",
+                "signs": [],
+                "value": {
+                  "time": "05:21"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:23",
+                "signs": [],
+                "value": {
+                  "time": "05:23"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:29",
+                "signs": [],
+                "value": {
+                  "time": "05:29"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:30",
+                "signs": [],
+                "value": {
+                  "time": "05:30"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:32",
+                "signs": [],
+                "value": {
+                  "time": "05:32"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:33",
+                "signs": [],
+                "value": {
+                  "time": "05:33"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:36",
+                "signs": [],
+                "value": {
+                  "time": "05:36"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:37",
+                "signs": [],
+                "value": {
+                  "time": "05:37"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:40",
+                "signs": [],
+                "value": {
+                  "time": "05:40"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:42",
+                "signs": [],
+                "value": {
+                  "time": "05:42"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:43",
+                "signs": [],
+                "value": {
+                  "time": "05:43"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:45",
+                "signs": [],
+                "value": {
+                  "time": "05:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:49",
+                "signs": [],
+                "value": {
+                  "time": "05:49"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:54",
+                "signs": [],
+                "value": {
+                  "time": "05:54"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:56",
+                "signs": [],
+                "value": {
+                  "time": "05:56"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:57",
+                "signs": [],
+                "value": {
+                  "time": "05:57"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:00",
+                "signs": [],
+                "value": {
+                  "time": "06:00"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "number": 304,
+          "raw_header": "Spoj 304",
+          "column": "E",
+          "signs": [
+            "X",
+            "BB",
+            "11"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "5:44",
+                "signs": [],
+                "value": {
+                  "time": "05:44"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:47",
+                "signs": [],
+                "value": {
+                  "time": "05:47"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:49",
+                "signs": [],
+                "value": {
+                  "time": "05:49"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:50",
+                "signs": [],
+                "value": {
+                  "time": "05:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:52",
+                "signs": [],
+                "value": {
+                  "time": "05:52"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:53",
+                "signs": [],
+                "value": {
+                  "time": "05:53"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:54",
+                "signs": [],
+                "value": {
+                  "time": "05:54"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:59",
+                "signs": [],
+                "value": {
+                  "time": "05:59"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:00",
+                "signs": [],
+                "value": {
+                  "time": "06:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:02",
+                "signs": [],
+                "value": {
+                  "time": "06:02"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:04",
+                "signs": [],
+                "value": {
+                  "time": "06:04"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:11",
+                "signs": [],
+                "value": {
+                  "time": "06:11"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:18",
+                "signs": [],
+                "value": {
+                  "time": "06:18"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:21",
+                "signs": [],
+                "value": {
+                  "time": "06:21"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:23",
+                "signs": [],
+                "value": {
+                  "time": "06:23"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:29",
+                "signs": [],
+                "value": {
+                  "time": "06:29"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:31",
+                "signs": [],
+                "value": {
+                  "time": "06:31"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:33",
+                "signs": [],
+                "value": {
+                  "time": "06:33"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:34",
+                "signs": [],
+                "value": {
+                  "time": "06:34"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:37",
+                "signs": [],
+                "value": {
+                  "time": "06:37"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:38",
+                "signs": [],
+                "value": {
+                  "time": "06:38"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:42",
+                "signs": [],
+                "value": {
+                  "time": "06:42"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:44",
+                "signs": [],
+                "value": {
+                  "time": "06:44"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:45",
+                "signs": [],
+                "value": {
+                  "time": "06:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:47",
+                "signs": [],
+                "value": {
+                  "time": "06:47"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:51",
+                "signs": [],
+                "value": {
+                  "time": "06:51"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:56",
+                "signs": [],
+                "value": {
+                  "time": "06:56"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:58",
+                "signs": [],
+                "value": {
+                  "time": "06:58"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:00",
+                "signs": [],
+                "value": {
+                  "time": "07:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:05",
+                "signs": [],
+                "value": {
+                  "time": "07:05"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "raw_header": "Spoj 4",
+          "column": "F",
+          "signs": [
+            "X",
+            "BB",
+            "10"
+          ],
+          "calls": [
+            {
+              "present": {
+                "raw": "5:44",
+                "signs": [],
+                "value": {
+                  "time": "05:44"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:47",
+                "signs": [],
+                "value": {
+                  "time": "05:47"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:49",
+                "signs": [],
+                "value": {
+                  "time": "05:49"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:50",
+                "signs": [],
+                "value": {
+                  "time": "05:50"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:52",
+                "signs": [],
+                "value": {
+                  "time": "05:52"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:53",
+                "signs": [],
+                "value": {
+                  "time": "05:53"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:54",
+                "signs": [],
+                "value": {
+                  "time": "05:54"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "5:59",
+                "signs": [],
+                "value": {
+                  "time": "05:59"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:00",
+                "signs": [],
+                "value": {
+                  "time": "06:00"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:02",
+                "signs": [],
+                "value": {
+                  "time": "06:02"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:04",
+                "signs": [],
+                "value": {
+                  "time": "06:04"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:11",
+                "signs": [],
+                "value": {
+                  "time": "06:11"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:18",
+                "signs": [],
+                "value": {
+                  "time": "06:18"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:21",
+                "signs": [],
+                "value": {
+                  "time": "06:21"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:23",
+                "signs": [],
+                "value": {
+                  "time": "06:23"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:29",
+                "signs": [],
+                "value": {
+                  "time": "06:29"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:31",
+                "signs": [],
+                "value": {
+                  "time": "06:31"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:34",
+                "signs": [],
+                "value": {
+                  "time": "06:34"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:35",
+                "signs": [],
+                "value": {
+                  "time": "06:35"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:38",
+                "signs": [],
+                "value": {
+                  "time": "06:38"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:39",
+                "signs": [],
+                "value": {
+                  "time": "06:39"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:43",
+                "signs": [],
+                "value": {
+                  "time": "06:43"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:45",
+                "signs": [],
+                "value": {
+                  "time": "06:45"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:46",
+                "signs": [],
+                "value": {
+                  "time": "06:46"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:49",
+                "signs": [],
+                "value": {
+                  "time": "06:49"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "6:55",
+                "signs": [],
+                "value": {
+                  "time": "06:55"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:01",
+                "signs": [],
+                "value": {
+                  "time": "07:01"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:03",
+                "signs": [],
+                "value": {
+                  "time": "07:03"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:05",
+                "signs": [],
+                "value": {
+                  "time": "07:05"
+                }
+              }
+            },
+            {
+              "present": {
+                "raw": "7:10",
+                "signs": [],
+                "value": {
+                  "time": "07:10"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "aux_columns": [
+        {
+          "column": "G",
+          "label": "km",
+          "cells": [
+            {
+              "row": 5,
+              "raw": "0"
+            },
+            {
+              "row": 6,
+              "raw": "1"
+            },
+            {
+              "row": 7,
+              "raw": "2"
+            },
+            {
+              "row": 8,
+              "raw": "3"
+            },
+            {
+              "row": 9,
+              "raw": "4"
+            },
+            {
+              "row": 10,
+              "raw": "5"
+            },
+            {
+              "row": 11,
+              "raw": "5"
+            },
+            {
+              "row": 12,
+              "raw": "10"
+            },
+            {
+              "row": 13,
+              "raw": "10"
+            },
+            {
+              "row": 14,
+              "raw": "10"
+            },
+            {
+              "row": 15,
+              "raw": "12"
+            },
+            {
+              "row": 16,
+              "raw": "17"
+            },
+            {
+              "row": 17,
+              "raw": "22"
+            },
+            {
+              "row": 18,
+              "raw": "22"
+            },
+            {
+              "row": 19,
+              "raw": "24"
+            },
+            {
+              "row": 20,
+              "raw": "29"
+            },
+            {
+              "row": 21,
+              "raw": "29"
+            },
+            {
+              "row": 22,
+              "raw": "30"
+            },
+            {
+              "row": 23,
+              "raw": "30"
+            },
+            {
+              "row": 24,
+              "raw": "33"
+            },
+            {
+              "row": 25,
+              "raw": "33"
+            },
+            {
+              "row": 26,
+              "raw": "37"
+            },
+            {
+              "row": 27,
+              "raw": "38"
+            },
+            {
+              "row": 28,
+              "raw": "38"
+            },
+            {
+              "row": 29,
+              "raw": "39"
+            },
+            {
+              "row": 30,
+              "raw": "42"
+            },
+            {
+              "row": 31,
+              "raw": "46"
+            },
+            {
+              "row": 32,
+              "raw": "47"
+            },
+            {
+              "row": 33,
+              "raw": "47"
+            },
+            {
+              "row": 34,
+              "raw": "49"
+            }
+          ]
+        },
+        {
+          "column": "H",
+          "label": "TPZ",
+          "cells": [
+            {
+              "row": 5,
+              "raw": "231"
+            },
+            {
+              "row": 6,
+              "raw": "231"
+            },
+            {
+              "row": 7,
+              "raw": "231"
+            },
+            {
+              "row": 8,
+              "raw": "231"
+            },
+            {
+              "row": 9,
+              "raw": "231"
+            },
+            {
+              "row": 10,
+              "raw": "231"
+            },
+            {
+              "row": 11,
+              "raw": "231"
+            },
+            {
+              "row": 12,
+              "raw": "231"
+            },
+            {
+              "row": 13,
+              "raw": "231"
+            },
+            {
+              "row": 14,
+              "raw": "231"
+            },
+            {
+              "row": 15,
+              "raw": "231"
+            },
+            {
+              "row": 16,
+              "raw": "221"
+            },
+            {
+              "row": 17,
+              "raw": "221"
+            },
+            {
+              "row": 18,
+              "raw": "221"
+            },
+            {
+              "row": 19,
+              "raw": "221"
+            },
+            {
+              "row": 20,
+              "raw": "111"
+            },
+            {
+              "row": 21,
+              "raw": "111"
+            },
+            {
+              "row": 22,
+              "raw": "111"
+            },
+            {
+              "row": 23,
+              "raw": "111"
+            },
+            {
+              "row": 24,
+              "raw": "101"
+            },
+            {
+              "row": 25,
+              "raw": "101"
+            },
+            {
+              "row": 26,
+              "raw": "101"
+            },
+            {
+              "row": 27,
+              "raw": "101"
+            },
+            {
+              "row": 28,
+              "raw": "101"
+            },
+            {
+              "row": 29,
+              "raw": "101"
+            },
+            {
+              "row": 30,
+              "raw": "100"
+            },
+            {
+              "row": 31,
+              "raw": "100"
+            },
+            {
+              "row": 32,
+              "raw": "100"
+            },
+            {
+              "row": 33,
+              "raw": "100"
+            },
+            {
+              "row": 34,
+              "raw": "100"
+            }
+          ]
+        }
+      ],
+      "trailing": [
+        {
+          "row": 36,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Prepravu zabezpečuje: ARRIVA Mobility Solutions, s.r.o., Drieňová 31, 821 01 Bratislava, tel. +421 915 733 733, informacie@arriva.sk"
+            }
+          ]
+        },
+        {
+          "row": 38,
+          "cells": [
+            {
+              "column": "A",
+              "raw": "Dopravný prostriedok: Autobus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "row": 4,
+      "key": "X",
+      "description": "ide v pracovných dňoch",
+      "rule": {
+        "clauses": [
+          {
+            "weekday": {
+              "effect": "operates",
+              "days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 5,
+      "key": "x",
+      "description": "zastávka len na znamenie alebo požiadanie",
+      "rule": null
+    },
+    {
+      "row": 6,
+      "key": "BB",
+      "description": "spoj s bezbariérovo prístupným vozidlom",
+      "rule": null
+    },
+    {
+      "row": 7,
+      "key": "10",
+      "description": "ide od 14.12.26 do 22.12.26, od 8.1.27 do 29.1.27, od 2.2.27 do 26.2.27, od 8.3.27 do 24.3.27, od 31.3.27 do 30.6.27, od 1.9.27 do 27.10.27, od 2.11.27 do 10.12.27",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "operates",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-12-14",
+                    "to": "2026-12-22"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-01-08",
+                    "to": "2027-01-29"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-02-02",
+                    "to": "2027-02-26"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-03-08",
+                    "to": "2027-03-24"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-03-31",
+                    "to": "2027-06-30"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-09-01",
+                    "to": "2027-10-27"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-11-02",
+                    "to": "2027-12-10"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "row": 8,
+      "key": "11",
+      "description": "ide od 23.12.26 do 7.1.27, 1.2.27, od 1.3.27 do 5.3.27, od 25.3.27 do 30.3.27, od 1.7.27 do 31.8.27, od 28.10.27 do 29.10.27",
+      "rule": {
+        "clauses": [
+          {
+            "date": {
+              "effect": "operates",
+              "modifier": "plain",
+              "dates": [
+                {
+                  "range": {
+                    "from": "2026-12-23",
+                    "to": "2027-01-07"
+                  }
+                },
+                {
+                  "day": "2027-02-01"
+                },
+                {
+                  "range": {
+                    "from": "2027-03-01",
+                    "to": "2027-03-05"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-03-25",
+                    "to": "2027-03-30"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-07-01",
+                    "to": "2027-08-31"
+                  }
+                },
+                {
+                  "range": {
+                    "from": "2027-10-28",
+                    "to": "2027-10-29"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [
+    {
+      "row": 4,
+      "column": "A",
+      "raw": "Integrovaný dopravný systém v Bratislavskom kraji"
+    }
+  ],
+  "diagnostics": [
+    {
+      "severity": "info",
+      "code": "sheet.missing",
+      "message": "missing direction sheet \"Smer tam\" (one-way line)",
+      "sheet": "Smer tam",
+      "cell": null,
+      "row": null
+    }
+  ]
+}

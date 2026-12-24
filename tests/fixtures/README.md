@@ -11,6 +11,8 @@ These are real CIS CP timetable XLSX files downloaded from the public portal
 | `L102968_260529_114167.xlsx` | 102968 | <http://portal.cp.sk/Down.aspx?f=xls/L102968_260529_114167.xlsx> | Inline attached `T(`, `T)` signs |
 | `L050421_261213_116006.xlsx` | 050421 | <http://portal.cp.sk/Down.aspx?f=xls/L050421_261213_116006.xlsx> | No `Poznámky`, `TPZ`, inline `M`/`m`/`x` |
 | `L404418_261213_116283.xlsx` | 404418 | <http://portal.cp.sk/Down.aspx?f=xls/L404418_261213_116283.xlsx> | Larger route with notes, `TPZ` and mixed signs |
+| `L050429_261213_116014.xlsx` | 050429 | <http://portal.cp.sk/Down.aspx?f=xls/L050429_261213_116014.xlsx> | One-way route: only `Smer tam`, no `Poznámky` |
+| `L010251_261213_116440.xlsx` | 010251 | <http://portal.cp.sk/Down.aspx?f=xls/L010251_261213_116440.xlsx> | One-way route: only `Smer späť`, with `Poznámky` |
 
 These files contain official public timetable data published by CIS CP; they
 are kept small and only for parser tests. Provenance URLs are documented here

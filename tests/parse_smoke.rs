@@ -223,6 +223,29 @@ fn header_and_trip_patterns_require_whitespace() {
 }
 
 #[test]
+fn one_way_line_missing_direction_is_info_not_warning() {
+    let bytes = workbook(&[
+        ("Smer tam", &standard_cells()),
+        ("Vysvetlenie značiek", &[]),
+    ]);
+
+    let timetable = parse(&bytes).unwrap();
+
+    assert_eq!(timetable.directions.len(), 1);
+    assert!(timetable.diagnostics.iter().any(|diag| {
+        diag.code == "sheet.missing"
+            && diag.severity == Severity::Info
+            && diag.message.contains("Smer späť")
+    }));
+    assert!(
+        !timetable
+            .diagnostics
+            .iter()
+            .any(|diag| diag.code == "sheet.missing" && diag.severity == Severity::Warning)
+    );
+}
+
+#[test]
 fn garbage_bytes_are_a_fatal_xlsx_error() {
     assert!(matches!(parse(b"not an xlsx"), Err(ParseError::Xlsx(_))));
 }

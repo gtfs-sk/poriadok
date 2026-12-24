@@ -77,7 +77,7 @@ Issues are reported as diagnostics with a `severity`, a stable dotted `code`, a 
 
 | Code | Severity | Trigger |
 | --- | --- | --- |
-| `sheet.missing` | Warning | Missing direction sheet or signs sheet |
+| `sheet.missing` | Info / Warning | Info: missing direction sheet (valid for one-way lines); Warning: missing signs sheet |
 | `sheet.unrecognized` | Info | Unknown sheet name in the workbook |
 | `sheet.noncanonical` | Info | Known sheet matched only after trimming/case folding |
 | `header.line_title` | Error | `A1` missing or not matching `Linka číslo …` |
@@ -167,7 +167,7 @@ cargo clippy --all-targets -- -D warnings
 cargo test
 ```
 
-The tests cover unit-level parsing, synthetic edge cases, malformed input, resource limits, serde round-trips, CLI behaviour and golden JSON snapshots for six real CIS CP files.
+The tests cover unit-level parsing, synthetic edge cases, malformed input, resource limits, serde round-trips, CLI behaviour and golden JSON snapshots for eight real CIS CP files, including one-way routes.
 
 <details>
 <summary>Updating golden snapshots</summary>
