@@ -14,6 +14,14 @@ struct ClassifiedSheet<'a> {
     canonical: bool,
 }
 
+/// Parse a CIS CP XLSX workbook into a [`Timetable`] intermediate representation.
+///
+/// # Errors
+///
+/// Returns [`ParseError::Xlsx`] when the bytes are not a readable XLSX workbook
+/// or exceed parser limits, and [`ParseError::NoDirections`] when the workbook
+/// has no recognised `Smer tam` / `Smer späť` sheet. All other input problems
+/// are reported as diagnostics inside the returned timetable.
 pub fn parse(bytes: &[u8]) -> Result<Timetable, ParseError> {
     let grid = Grid::from_bytes(bytes)?;
     let mut diagnostics = Vec::new();

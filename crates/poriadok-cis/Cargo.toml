@@ -1,6 +1,8 @@
 [package]
 name = "poriadok-cis"
 description = "Typed parser for Slovak CIS CP XLSX timetables"
+keywords = ["cis", "slovakia", "public-transport", "timetable", "xlsx"]
+categories = ["parser-implementations", "data-formats"]
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -12,10 +14,9 @@ workspace = true
 
 [dependencies]
 calamine.workspace = true
-clap.workspace = true
 serde.workspace = true
-serde_json.workspace = true
 thiserror.workspace = true
 
 [dev-dependencies]
 rust_xlsxwriter = "0.107"
+serde_json.workspace = true

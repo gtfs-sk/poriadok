@@ -1,13 +1,15 @@
-mod common;
-
 use std::fs;
 use std::path::PathBuf;
 use std::process::Command;
+
+use rust_xlsxwriter::Workbook;
 
 const BIN: &str = env!("CARGO_BIN_EXE_poriadok-cis");
 
 fn fixture(name: &str) -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+        .join("..")
+        .join("poriadok-cis")
         .join("tests")
         .join("fixtures")
         .join(name)
@@ -17,6 +19,17 @@ fn temp_path(name: &str) -> PathBuf {
     let dir = std::env::temp_dir().join("poriadok-cis-tests");
     fs::create_dir_all(&dir).unwrap();
     dir.join(format!("{}-{name}", std::process::id()))
+}
+
+fn minimal_bad_header_workbook() -> Vec<u8> {
+    let mut workbook = Workbook::new();
+    let worksheet = workbook.add_worksheet();
+    worksheet.set_name("Smer tam").unwrap();
+    worksheet.write_string(0, 0, "Nonsense").unwrap();
+    worksheet
+        .write_string(1, 0, "Platí od 1.1.2026 do 2.1.2026")
+        .unwrap();
+    workbook.save_to_buffer().unwrap()
 }
 
 #[test]
@@ -77,12 +90,8 @@ fn cli_exits_1_for_garbage_bytes() {
 
 #[test]
 fn cli_exits_1_and_prints_error_diagnostics_to_stderr() {
-    let bytes = common::workbook(&[(
-        "Smer tam",
-        &[("A1", "Nonsense"), ("A2", "Platí od 1.1.2026 do 2.1.2026")],
-    )]);
     let path = temp_path("bad_header.xlsx");
-    fs::write(&path, bytes).unwrap();
+    fs::write(&path, minimal_bad_header_workbook()).unwrap();
 
     let output = Command::new(BIN)
         .args(["parse", path.to_str().unwrap()])

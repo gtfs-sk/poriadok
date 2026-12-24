@@ -382,11 +382,20 @@ name = "poriadok-cis"
 version = "0.1.0"
 dependencies = [
  "calamine",
- "clap",
  "rust_xlsxwriter",
  "serde",
  "serde_json",
  "thiserror",
+]
+
+[[package]]
+name = "poriadok-cis-cli"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "poriadok-cis",
+ "rust_xlsxwriter",
+ "serde_json",
 ]
 
 [[package]]
